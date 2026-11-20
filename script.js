@@ -115,7 +115,7 @@ const day1Data = [
 
 // Данные 2 дня
 const day2Data = [
-    { name: "Саша Воргун", entry: 4100, start: 2100, extra: 0, exit: 17620, total: 19620 },
+    { name: "Саша Ворчун", entry: 4100, start: 2100, extra: 0, exit: 17620, total: 19620 },
     { name: "Денис Дон", entry: 4100, start: 2100, extra: 2000, exit: 14075, total: 14075 },
     { name: "Даниил Ясев", entry: 4100, start: 2100, extra: 0, exit: 10745, total: 12745 },
     { name: "Семён Ануфриев", entry: 4100, start: 2100, extra: 0, exit: 10460, total: 12460 },
@@ -142,36 +142,66 @@ const day2Data = [
     { name: "муся", entry: 4100, start: 2100, extra: 2000, exit: 0, total: 0 }
 ];
 
-// Пустые массивы для будущих игр
-const day3Data = [];
+// Данные 3 дня
+const day3Data = [
+    { name: "Артём SUB", entry: 4100, start: 2100, extra: 2000, exit: 11620, total: 11620 },
+    { name: "муся", entry: 4100, start: 2100, extra: 0, exit: 9130, total: 11130 },
+    { name: "Леон", entry: 4100, start: 2100, extra: 0, exit: 8800, total: 10800 },
+    { name: "Шурик Шилкин", entry: 4100, start: 2100, extra: 0, exit: 8195, total: 10195 },
+    { name: "Немощь", entry: 4100, start: 2100, extra: 2000, exit: 8210, total: 8210 },
+    { name: "Евгений Ц", entry: 4100, start: 2100, extra: 0, exit: 6070, total: 8070 },
+    { name: "Дима Жур", entry: 4100, start: 2100, extra: 2000, exit: 6920, total: 6920 },
+    { name: "Аня Жук", entry: 4100, start: 2100, extra: 0, exit: 4505, total: 6505 },
+    { name: "Лиза Арц", entry: 4100, start: 2100, extra: 0, exit: 4260, total: 6260 },
+    { name: "Богдан А", entry: 4100, start: 2100, extra: 2000, exit: 5420, total: 5420 },
+    { name: "Егор АА 11", entry: 4100, start: 2100, extra: 0, exit: 3325, total: 5325 },
+    { name: "Федор К", entry: 4100, start: 2100, extra: 0, exit: 3100, total: 5100 },
+    { name: "Саша Ворчун", entry: 4100, start: 2100, extra: 0, exit: 2950, total: 4950 },
+    { name: "Даша Хромова", entry: 4100, start: 2100, extra: 0, exit: 2075, total: 4075 },
+    { name: "Денис Дон", entry: 4100, start: 2100, extra: 2000, exit: 4025, total: 4025 },
+    { name: "Соня Серж", entry: 4100, start: 2100, extra: 2000, exit: 3785, total: 3785 },
+    { name: "Стас ISK", entry: 4100, start: 2100, extra: 2000, exit: 3480, total: 3480 },
+    { name: "Максим Гав", entry: 4100, start: 2100, extra: 0, exit: 845, total: 2845 },
+    { name: "Андрей Пот", entry: 4100, start: 2100, extra: 2000, exit: 2545, total: 2545 },
+    { name: "Михаил Козадой", entry: 4100, start: 2100, extra: 0, exit: 10, total: 2010 },
+    { name: "Полина Матыцына", entry: 4100, start: 2100, extra: 2000, exit: 1470, total: 1470 },
+    { name: "Марьям С", entry: 4100, start: 2100, extra: 2000, exit: 225, total: 225 },
+    { name: "Роман Лод", entry: 4100, start: 2100, extra: 2000, exit: 200, total: 200 },
+    { name: "Семён Ануфриев", entry: 4100, start: 2100, extra: 2000, exit: 0, total: 0 },
+    { name: "Петя Пётр", entry: 4100, start: 2100, extra: 2000, exit: 0, total: 0 },
+    { name: "Виктор 42", entry: 4100, start: 2100, extra: 2000, exit: 0, total: 0 },
+    { name: "Саша Коч", entry: 4100, start: 2100, extra: 2000, exit: 0, total: 0 }
+];
+
+// Пустой массив для 4-го дня
 const day4Data = [];
 
-// Данные рейтинга (после 1 дня)
+// Данные рейтинга (после 2 дня)
 const ratingBeforeFinal = [
-    { name: "Богдан А", rating: 1836, attendance: 58 },
-    { name: "Семён Ануфриев", rating: 1590, attendance: 48 },
+    { name: "Богдан А", rating: 1836, attendance: 59 },
+    { name: "Семён Ануфриев", rating: 1590, attendance: 49 },
     { name: "Полина Матыцына", rating: 1366, attendance: 46 },
     { name: "Никита Зейн", rating: 1350, attendance: 38 },
     { name: "Шурик Шилкин", rating: 1324, attendance: 57 },
-    { name: "Артём SUB", rating: 1307, attendance: 33 },
+    { name: "Артём SUB", rating: 1307, attendance: 34 },
     { name: "Михаил Наб", rating: 1304, attendance: 35 },
-    { name: "Немощь", rating: 1304, attendance: 29 },
-    { name: "Егор АА 11", rating: 1303, attendance: 49 },
-    { name: "Роман Лод", rating: 1272, attendance: 38 },
+    { name: "Немощь", rating: 1304, attendance: 30 },
+    { name: "Егор АА 11", rating: 1303, attendance: 50 },
+    { name: "Роман Лод", rating: 1272, attendance: 39 },
     { name: "Jane 007", rating: 1264, attendance: 42 },
     { name: "Ирина Ага", rating: 1225, attendance: 31 },
-    { name: "Михаил Козадой", rating: 1184, attendance: 41 },
-    { name: "Саша Коч", rating: 1178, attendance: 40 },
+    { name: "Михаил Козадой", rating: 1184, attendance: 42 },
+    { name: "Саша Коч", rating: 1178, attendance: 41 },
     { name: "Coach krotovski", rating: 1167, attendance: 26 },
-    { name: "Соня Серж", rating: 1037, attendance: 44 },
-    { name: "Макар Аве", rating: 1004, attendance: 39 },
+    { name: "Соня Серж", rating: 1037, attendance: 45 },
+    { name: "Макар Аве", rating: 1004, attendance: 40 },
     { name: "grooveman", rating: 956, attendance: 21 },
     { name: "Егор Вино", rating: 927, attendance: 35 },
-    { name: "муся", rating: 913, attendance: 21 },
+    { name: "муся", rating: 913, attendance: 22 },
     { name: "Кристина А", rating: 869, attendance: 28 },
     { name: "Лиза Арц", rating: 864, attendance: 16 },
-    { name: "Аня Жук", rating: 836, attendance: 18 },
-    { name: "Даша Хромова", rating: 775, attendance: 32 },
+    { name: "Аня Жук", rating: 850, attendance: 19 },
+    { name: "Даша Хромова", rating: 775, attendance: 33 },
     { name: "Евгений Ц", rating: 748, attendance: 17 },
     { name: "Robert Юниксфактёр", rating: 747, attendance: 17 },
     { name: "Саша Тяжелов", rating: 741, attendance: 9 },
@@ -179,29 +209,30 @@ const ratingBeforeFinal = [
     { name: "Неопознанный утконос", rating: 728, attendance: 18 },
     { name: "Саша Бел", rating: 715, attendance: 11 },
     { name: "Влад Владшток", rating: 714, attendance: 32 },
-    { name: "Кирилл Лед", rating: 689, attendance: 16 },
+    { name: "Кирилл Лед", rating: 694, attendance: 17 },
     { name: "Том", rating: 669, attendance: 25 },
-    { name: "Надя Котик", rating: 659, attendance: 15 },
+    { name: "Надя Котик", rating: 667, attendance: 16 },
+    { name: "Петя Пётр", rating: 651, attendance: 15 },
     { name: "Сергей Ман", rating: 651, attendance: 13 },
-    { name: "Петя Пётр", rating: 642, attendance: 14 },
     { name: "Матвей Пригожий", rating: 612, attendance: 22 },
     { name: "Дмитрий Ник", rating: 607, attendance: 16 },
     { name: "Леонид П", rating: 600, attendance: 9 },
-    { name: "Стас ISK", rating: 597, attendance: 22 },
+    { name: "Стас ISK", rating: 597, attendance: 23 },
     { name: "Надя Жб", rating: 529, attendance: 15 },
     { name: "Федор К", rating: 522, attendance: 13 },
+    { name: "Соня Новикова", rating: 506, attendance: 12 },
     { name: "Серж", rating: 503, attendance: 10 },
     { name: "Вова Гриненко", rating: 493, attendance: 11 },
     { name: "Даниил Ершов", rating: 487, attendance: 12 },
     { name: "Ксюша Лис", rating: 487, attendance: 9 },
     { name: "Свидетель", rating: 484, attendance: 11 },
     { name: "Вова Баж", rating: 482, attendance: 9 },
-    { name: "Соня Новикова", rating: 469, attendance: 11 },
     { name: "Настя К", rating: 464, attendance: 11 },
     { name: "Александр Будда", rating: 442, attendance: 13 },
     { name: "Екатерина С", rating: 405, attendance: 9 },
+    { name: "Мария Павлова", rating: 397, attendance: 9 },
     { name: "Андрей Фломастер", rating: 384, attendance: 14 },
-    { name: "Мария Павлова", rating: 363, attendance: 8 },
+    { name: "Денис Дон", rating: 373, attendance: 7 },
     { name: "Петя Федоров", rating: 353, attendance: 5 },
     { name: "Сергей МЭЗ", rating: 349, attendance: 1 },
     { name: "Максим Б", rating: 338, attendance: 5 },
@@ -209,7 +240,6 @@ const ratingBeforeFinal = [
     { name: "Инна М", rating: 306, attendance: 12 },
     { name: "Настя Буд", rating: 299, attendance: 5 },
     { name: "Всеволод Кузнецов", rating: 277, attendance: 6 },
-    { name: "Денис Дон", rating: 276, attendance: 6 },
     { name: "Даша Yellow", rating: 271, attendance: 4 },
     { name: "Иван Антипов", rating: 267, attendance: 5 },
     { name: "Вадим Константинов", rating: 263, attendance: 4 },
@@ -224,16 +254,18 @@ const ratingBeforeFinal = [
     { name: "Лев Р", rating: 219, attendance: 4 },
     { name: "Анна К", rating: 207, attendance: 6 },
     { name: "Николай Ж", rating: 207, attendance: 6 },
+    { name: "Марсель", rating: 191, attendance: 4 },
     { name: "Мойша", rating: 189, attendance: 4 },
     { name: "Дима Гончаров", rating: 183, attendance: 2 },
     { name: "Юля Зейн", rating: 182, attendance: 3 },
     { name: "Алексей Фалин", rating: 164, attendance: 1 },
     { name: "Наташа Бонд", rating: 162, attendance: 5 },
     { name: "Алёна Ф", rating: 155, attendance: 2 },
-    { name: "Марсель", rating: 148, attendance: 3 },
     { name: "Глеб Витязь", rating: 142, attendance: 5 },
     { name: "Никита Башкин", rating: 141, attendance: 2 },
     { name: "Андрей Морфиус", rating: 139, attendance: 5 },
+    { name: "Саша Ворчун", rating: 137, attendance: 1 },
+    { name: "Даниил Ясев", rating: 136, attendance: 2 },
     { name: "Джибути", rating: 129, attendance: 5 },
     { name: "Арзу", rating: 125, attendance: 3 },
     { name: "Владимир Бул", rating: 119, attendance: 5 },
@@ -271,13 +303,14 @@ const ratingBeforeFinal = [
     { name: "Наташа С", rating: 66, attendance: 2 },
     { name: "Илья Ерёмин", rating: 65, attendance: 1 },
     { name: "Сергей Ш", rating: 64, attendance: 1 },
-    { name: "Мьянма", rating: 63, attendance: 2 },
     { name: "Артемий Мен", rating: 63, attendance: 2 },
     { name: "Катя М", rating: 63, attendance: 2 },
+    { name: "Мьянма", rating: 63, attendance: 2 },
     { name: "Саша Назарова", rating: 63, attendance: 1 },
     { name: "Инна Шашкина", rating: 62, attendance: 3 },
     { name: "Глеб Макеев", rating: 62, attendance: 1 },
     { name: "Артём Акулов", rating: 61, attendance: 2 },
+    { name: "Роман Kisslove", rating: 61, attendance: 1 },
     { name: "Роман Г", rating: 61, attendance: 1 },
     { name: "Никита Караксик", rating: 60, attendance: 2 },
     { name: "Леша Ч", rating: 60, attendance: 1 },
@@ -285,11 +318,11 @@ const ratingBeforeFinal = [
     { name: "Катя Берг", rating: 59, attendance: 2 },
     { name: "Влад Пив", rating: 59, attendance: 1 },
     { name: "Михаил Крю", rating: 58, attendance: 1 },
-    { name: "Даниил Ясев", rating: 57, attendance: 1 },
     { name: "Артур Король", rating: 57, attendance: 1 },
     { name: "Илья Хом", rating: 57, attendance: 1 },
     { name: "Макс Пиво", rating: 57, attendance: 1 },
     { name: "Таня Т", rating: 56, attendance: 2 },
+    { name: "Виктор 42", rating: 56, attendance: 1 },
     { name: "Ся Ся", rating: 56, attendance: 1 },
     { name: "Юрий Белый", rating: 56, attendance: 1 },
     { name: "Иван Грозный", rating: 55, attendance: 2 },
@@ -348,9 +381,9 @@ const ratingBeforeFinal = [
     { name: "Даша Лев", rating: 28, attendance: 1 },
     { name: "Паша Н", rating: 28, attendance: 1 },
     { name: "Ульяна Ану", rating: 28, attendance: 1 },
-    { name: "Никита ВАР", rating: 27, attendance: 1 },
     { name: "Лиза О", rating: 27, attendance: 1 },
     { name: "Наташа Алекс", rating: 27, attendance: 1 },
+    { name: "Никита ВАР", rating: 27, attendance: 1 },
     { name: "Потапыч", rating: 27, attendance: 1 },
     { name: "Алехан", rating: 26, attendance: 1 },
     { name: "Анастасия Ильина", rating: 26, attendance: 1 },
@@ -395,65 +428,67 @@ const ratingBeforeFinal = [
     { name: "Александр Гиг", rating: 13, attendance: 1 }
 ];
 
-// Добавки после 2 дня
-const ratingAdditionsAfterDay2 = [
-    { name: "Аня Жук", addition: 14 },
-    { name: "Артём SUB", addition: 0 },
+// Добавки после 3 дня
+const ratingAdditionsAfterDay3 = [
+    { name: "Андрей Пот", addition: 33 },
+    { name: "Аня Жук", addition: 15 },
+    { name: "Артём SUB", addition: 80 },
     { name: "Богдан А", addition: 0 },
-    { name: "Виктор 42", addition: 56 },
-    { name: "Даниил Ясев", addition: 79 },
+    { name: "Виктор 42", addition: 28 },
     { name: "Даша Хромова", addition: 0 },
-    { name: "Денис Дон", addition: 97 },
+    { name: "Денис Дон", addition: 37 },
+    { name: "Дима Жур", addition: 54 },
+    { name: "Евгений Ц", addition: 30 },
     { name: "Егор АА 11", addition: 0 },
-    { name: "Кирилл Лед", addition: 5 },
-    { name: "Макар Аве", addition: 0 },
-    { name: "Мария Павлова", addition: 34 },
-    { name: "Марсель", addition: 43 },
+    { name: "Леон", addition: 82 },
+    { name: "Лиза Арц", addition: 5 },
+    { name: "Максим Гав", addition: 34 },
+    { name: "Марьям С", addition: 30 },
     { name: "Михаил Козадой", addition: 0 },
-    { name: "муся", addition: 0 },
-    { name: "Надя Котик", addition: 8 },
-    { name: "Немощь", addition: 0 },
-    { name: "Петя Пётр", addition: 9 },
-    { name: "Роман Kisslove", addition: 61 },
+    { name: "муся", addition: 62 },
+    { name: "Немощь", addition: 1 },
+    { name: "Петя Пётр", addition: 0 },
+    { name: "Полина Матыцына", addition: 0 },
     { name: "Роман Лод", addition: 0 },
-    { name: "Саша Воргун", addition: 137 },
+    { name: "Саша Ворчун", addition: 39 },
     { name: "Саша Коч", addition: 0 },
     { name: "Семён Ануфриев", addition: 0 },
-    { name: "Соня Новикова", addition: 37 },
     { name: "Соня Серж", addition: 0 },
-    { name: "Стас ISK", addition: 0 }
+    { name: "Стас ISK", addition: 6 },
+    { name: "Федор К", addition: 21 },
+    { name: "Шурик Шилкин", addition: 0 }
 ];
 
 // Охота за головами
 const huntingData = [
+    { name: "Саша Ворчун", value: 2050 },
+    { name: "Артём SUB", value: 1680 },
     { name: "Даниил Ясев", value: 1400 },
-    { name: "Семён Ануфриев", value: 1375 },
-    { name: "Полина Матыцына", value: 1300 },
     { name: "Шурик Шилкин", value: 1100 },
     { name: "Михаил Наб", value: 1000 },
     { name: "Егор АА 11", value: 800 },
     { name: "Jane 007", value: 800 },
-    { name: "Саша Воргун", value: 800 },
-    { name: "Артём SUB", value: 775 },
-    { name: "Богдан А", value: 750 },
+    { name: "Семён Ануфриев", value: 690 },
+    { name: "Полина Матыцына", value: 650 },
     { name: "Никита Зейн", value: 600 },
     { name: "Ирина Ага", value: 600 },
     { name: "Михаил Козадой", value: 600 },
     { name: "Матвей Пригожий", value: 600 },
     { name: "Дима Гончаров", value: 600 },
-    { name: "Немощь", value: 400 },
-    { name: "Роман Лод", value: 400 },
+    { name: "Богдан А", value: 575 },
+    { name: "Саша Коч", value: 540 },
+    { name: "Соня Серж", value: 425 },
     { name: "Макар Аве", value: 400 },
     { name: "Егор Вино", value: 400 },
+    { name: "муся", value: 400 },
     { name: "Надя Котик", value: 350 },
-    { name: "Виктор 42", value: 350 },
-    { name: "Саша Коч", value: 300 },
     { name: "Coach krotovski", value: 300 },
     { name: "Мария Павлова", value: 300 },
-    { name: "муся", value: 200 },
+    { name: "Немощь", value: 250 },
+    { name: "Роман Лод", value: 200 },
     { name: "grooveman", value: 200 },
     { name: "Даниил Ершов", value: 200 },
-    { name: "Соня Серж", value: 100 }
+    { name: "Виктор 42", value: 175 }
 ];
 
 // ========== ГЛОБАЛЬНЫЕ ПЕРЕМЕННЫЕ ==========
@@ -468,7 +503,7 @@ function formatNumber(num) {
 
 function getRatingData() {
     const beforeMap = new Map(ratingBeforeFinal.map(p => [p.name, { rating: p.rating, attendance: p.attendance }]));
-    const additionMap = new Map(ratingAdditionsAfterDay2.map(p => [p.name, p.addition]));
+    const additionMap = new Map(ratingAdditionsAfterDay3.map(p => [p.name, p.addition]));
     const result = [];
 
     ratingBeforeFinal.forEach(p => {
@@ -480,11 +515,11 @@ function getRatingData() {
             attendance: newAttendance,
             change: add,
             newRating: p.rating + add,
-            playedInDay2: additionMap.has(p.name)
+            playedInDay3: additionMap.has(p.name)
         });
     });
 
-    ratingAdditionsAfterDay2.forEach(add => {
+    ratingAdditionsAfterDay3.forEach(add => {
         if (!beforeMap.has(add.name)) {
             result.push({
                 name: add.name,
@@ -492,7 +527,7 @@ function getRatingData() {
                 attendance: 1,
                 change: add.addition,
                 newRating: add.addition,
-                playedInDay2: true
+                playedInDay3: true
             });
         }
     });
@@ -520,38 +555,42 @@ function getPositionChanges() {
     return changes;
 }
 
-// Изменения позиций для таблицы ФИНАЛ (сравнение после 1 дня и суммы 1+2)
+// Изменения позиций для таблицы ФИНАЛ (сравнение после 2 дня и суммы 1+2+3)
 function getFinalPositionChanges() {
-    const afterDay1 = [...day1Data].sort((a, b) => b.total - a.total).map((p, idx) => ({ 
-        name: p.name, 
-        position: idx + 1, 
-        total: p.total 
-    }));
-    
-    const afterDay2Map = new Map();
-    day1Data.forEach(p => afterDay2Map.set(p.name, p.total));
+    const totals12Map = new Map();
+    day1Data.forEach(p => totals12Map.set(p.name, p.total));
     day2Data.forEach(p => {
-        if (afterDay2Map.has(p.name)) afterDay2Map.set(p.name, afterDay2Map.get(p.name) + p.total);
-        else afterDay2Map.set(p.name, p.total);
+        if (totals12Map.has(p.name)) totals12Map.set(p.name, totals12Map.get(p.name) + p.total);
+        else totals12Map.set(p.name, p.total);
     });
-    
-    const afterDay2 = Array.from(afterDay2Map.entries()).map(([name, total]) => ({ name, total }))
+    const afterDay2 = Array.from(totals12Map.entries())
+        .map(([name, total]) => ({ name, total }))
         .sort((a, b) => b.total - a.total)
         .map((p, idx) => ({ name: p.name, position: idx + 1, total: p.total }));
-    
+
+    const totals123Map = new Map(totals12Map);
+    day3Data.forEach(p => {
+        if (totals123Map.has(p.name)) totals123Map.set(p.name, totals123Map.get(p.name) + p.total);
+        else totals123Map.set(p.name, p.total);
+    });
+    const afterDay3 = Array.from(totals123Map.entries())
+        .map(([name, total]) => ({ name, total }))
+        .sort((a, b) => b.total - a.total)
+        .map((p, idx) => ({ name: p.name, position: idx + 1, total: p.total }));
+
     const changes = new Map();
-    const allPlayers = new Set([...afterDay1.map(p => p.name), ...afterDay2.map(p => p.name)]);
-    
+    const allPlayers = new Set([...afterDay2.map(p => p.name), ...afterDay3.map(p => p.name)]);
+
     allPlayers.forEach(playerName => {
-        const day1Player = afterDay1.find(p => p.name === playerName);
-        const day2Player = afterDay2.find(p => p.name === playerName);
-        
-        if (!day1Player && day2Player) {
+        const d2 = afterDay2.find(p => p.name === playerName);
+        const d3 = afterDay3.find(p => p.name === playerName);
+
+        if (!d2 && d3) {
             changes.set(playerName, { type: 'new', change: 0 });
-        } else if (day1Player && !day2Player) {
+        } else if (d2 && !d3) {
             changes.set(playerName, { type: 'down', change: 999 });
-        } else if (day1Player && day2Player) {
-            const diff = day1Player.position - day2Player.position;
+        } else if (d2 && d3) {
+            const diff = d2.position - d3.position;
             if (diff > 0) changes.set(playerName, { type: 'up', change: diff });
             else if (diff < 0) changes.set(playerName, { type: 'down', change: Math.abs(diff) });
             else changes.set(playerName, { type: 'same', change: 0 });
@@ -606,7 +645,7 @@ function fillRatingTable() {
 
         let changeSign = '';
         if (p.change > 0) changeSign = `+${p.change}`;
-        else if (p.change === 0 && p.playedInDay2 === true) changeSign = '+0';
+        else if (p.change === 0 && p.playedInDay3 === true) changeSign = '+0';
         else if (p.change === 0) changeSign = '0';
         else changeSign = `${p.change}`;
 
@@ -728,11 +767,11 @@ function fillPreviousResultsTable() {
     document.getElementById('averageStack').textContent = '0';
 }
 
-function fillDay1Table() {
-    const tbody = document.getElementById('day1Table');
+function fillDayTable(dayNumber, data, tableId) {
+    const tbody = document.getElementById(tableId);
     if (!tbody) return;
 
-    const sortedData = [...day1Data].sort((a, b) => b.total - a.total);
+    const sortedData = [...data].sort((a, b) => b.total - a.total);
     const filteredData = currentSearchTerm === ''
         ? sortedData
         : sortedData.filter(p => p.name.toLowerCase().includes(currentSearchTerm));
@@ -746,7 +785,7 @@ function fillDay1Table() {
     }
 
     const mobile = isMobile();
-    const table = document.getElementById('day1TableElement');
+    const table = document.getElementById(tableId + 'Element');
     const isExpanded = table ? table.classList.contains('expanded') : false;
     const hideExtraColumns = mobile && !isExpanded;
 
@@ -773,7 +812,7 @@ function fillDay1Table() {
         }
     });
 
-    const thead = document.querySelector('#day1TableElement thead');
+    const thead = document.querySelector('#' + tableId + 'Element thead');
     if (thead && hideExtraColumns) {
         const headers = thead.querySelectorAll('th');
         for (let i = 2; i <= 5; i++) if (headers[i]) headers[i].style.display = 'none';
@@ -783,70 +822,14 @@ function fillDay1Table() {
     }
 
     document.getElementById('totalPlayers').textContent = filteredData.length;
-    const totalSum = day1Data.reduce((sum, p) => sum + p.total, 0);
-    const avgStack = Math.round(totalSum / day1Data.length);
+    const totalSum = data.reduce((sum, p) => sum + p.total, 0);
+    const avgStack = Math.round(totalSum / data.length);
     document.getElementById('averageStack').textContent = formatNumber(avgStack);
 }
 
-function fillDay2Table() {
-    const tbody = document.getElementById('day2Table');
-    if (!tbody) return;
-
-    const sortedData = [...day2Data].sort((a, b) => b.total - a.total);
-    const filteredData = currentSearchTerm === ''
-        ? sortedData
-        : sortedData.filter(p => p.name.toLowerCase().includes(currentSearchTerm));
-
-    const searchResults = document.getElementById('searchResults');
-    const resultsCount = document.getElementById('resultsCount');
-    if (currentSearchTerm === '') searchResults.style.display = 'none';
-    else {
-        searchResults.style.display = 'block';
-        resultsCount.textContent = filteredData.length;
-    }
-
-    const mobile = isMobile();
-    const table = document.getElementById('day2TableElement');
-    const isExpanded = table ? table.classList.contains('expanded') : false;
-    const hideExtraColumns = mobile && !isExpanded;
-
-    tbody.innerHTML = '';
-
-    filteredData.forEach((item) => {
-        const realPosition = sortedData.findIndex(d => d.name === item.name) + 1;
-        const row = tbody.insertRow();
-
-        row.insertCell(0).innerHTML = realPosition;
-        row.insertCell(1).innerHTML = item.name;
-        row.insertCell(2).innerHTML = formatNumber(item.entry);
-        row.insertCell(3).innerHTML = formatNumber(item.start);
-        row.insertCell(4).innerHTML = formatNumber(item.extra);
-        row.insertCell(5).innerHTML = formatNumber(item.exit);
-
-        const totalCell = row.insertCell(6);
-        totalCell.innerHTML = formatNumber(item.total);
-        if (item.total > 0) totalCell.className = 'positive-result';
-        else if (item.total < 0) totalCell.className = 'negative-result';
-
-        if (hideExtraColumns) {
-            for (let i = 2; i <= 5; i++) if (row.cells[i]) row.cells[i].style.display = 'none';
-        }
-    });
-
-    const thead = document.querySelector('#day2TableElement thead');
-    if (thead && hideExtraColumns) {
-        const headers = thead.querySelectorAll('th');
-        for (let i = 2; i <= 5; i++) if (headers[i]) headers[i].style.display = 'none';
-    } else if (thead) {
-        const headers = thead.querySelectorAll('th');
-        for (let i = 2; i <= 5; i++) if (headers[i]) headers[i].style.display = '';
-    }
-
-    document.getElementById('totalPlayers').textContent = filteredData.length;
-    const totalSum = day2Data.reduce((sum, p) => sum + p.total, 0);
-    const avgStack = Math.round(totalSum / day2Data.length);
-    document.getElementById('averageStack').textContent = formatNumber(avgStack);
-}
+function fillDay1Table() { fillDayTable(1, day1Data, 'day1Table'); }
+function fillDay2Table() { fillDayTable(2, day2Data, 'day2Table'); }
+function fillDay3Table() { fillDayTable(3, day3Data, 'day3Table'); }
 
 function fillFinalTable() {
     const tbody = document.getElementById('finalTable');
@@ -855,20 +838,23 @@ function fillFinalTable() {
     const nameSet = new Set();
     day1Data.forEach(p => nameSet.add(p.name));
     day2Data.forEach(p => nameSet.add(p.name));
+    day3Data.forEach(p => nameSet.add(p.name));
 
     const results = [];
     nameSet.forEach(name => {
         const d1 = day1Data.find(p => p.name === name);
         const d2 = day2Data.find(p => p.name === name);
+        const d3 = day3Data.find(p => p.name === name);
         const day1Total = d1 ? d1.total : 0;
         const day2Total = d2 ? d2.total : 0;
+        const day3Total = d3 ? d3.total : 0;
         results.push({
             name: name,
             day1: day1Total,
             day2: day2Total,
-            day3: 0,
+            day3: day3Total,
             day4: 0,
-            total: day1Total + day2Total
+            total: day1Total + day2Total + day3Total
         });
     });
 
@@ -1008,6 +994,7 @@ function performSearch() {
     else if (activeTab.id === 'huntingNominations') fillHuntingNominationsTable();
     else if (activeTab.id === 'day1') fillDay1Table();
     else if (activeTab.id === 'day2') fillDay2Table();
+    else if (activeTab.id === 'day3') fillDay3Table();
     else if (activeTab.id === 'final') fillFinalTable();
 }
 
@@ -1021,7 +1008,8 @@ function setupAutocomplete() {
         ...ratingData.map(p => p.name),
         ...huntingData.map(p => p.name),
         ...day1Data.map(p => p.name),
-        ...day2Data.map(p => p.name)
+        ...day2Data.map(p => p.name),
+        ...day3Data.map(p => p.name)
     ])].sort();
 
     input.addEventListener('input', (e) => {
@@ -1094,7 +1082,7 @@ function showTab(tabName) {
     document.getElementById('searchResults').style.display = 'none';
     
     const expandBtn = document.querySelector('.expand-button');
-    if (tabName === 'day3' || tabName === 'day4') {
+    if (tabName === 'day4') {
         expandBtn.style.display = 'none';
     } else {
         expandBtn.style.display = 'block';
@@ -1107,6 +1095,7 @@ function showTab(tabName) {
     else if (tabName === 'huntingNominations') fillHuntingNominationsTable();
     else if (tabName === 'day1') fillDay1Table();
     else if (tabName === 'day2') fillDay2Table();
+    else if (tabName === 'day3') fillDay3Table();
     else if (tabName === 'final') fillFinalTable();
     else {
         document.getElementById('totalPlayers').textContent = 0;
@@ -1131,6 +1120,7 @@ function toggleTableExpand() {
     else if (activeTab.id === 'previousResults') fillPreviousResultsTable();
     else if (activeTab.id === 'day1') fillDay1Table();
     else if (activeTab.id === 'day2') fillDay2Table();
+    else if (activeTab.id === 'day3') fillDay3Table();
     else if (activeTab.id === 'final') fillFinalTable();
 }
 
@@ -1145,7 +1135,7 @@ function resetTableExpand() {
 document.addEventListener('DOMContentLoaded', () => {
     setupAutocomplete();
     
-    showTab('day2');
+    showTab('day3');
 
     document.getElementById('clearSearch').addEventListener('click', () => {
         document.getElementById('searchInput').value = '';
@@ -1161,6 +1151,7 @@ document.addEventListener('DOMContentLoaded', () => {
             else if (activeTab.id === 'previousResults') fillPreviousResultsTable();
             else if (activeTab.id === 'day1') fillDay1Table();
             else if (activeTab.id === 'day2') fillDay2Table();
+            else if (activeTab.id === 'day3') fillDay3Table();
             else if (activeTab.id === 'final') fillFinalTable();
         }
     });

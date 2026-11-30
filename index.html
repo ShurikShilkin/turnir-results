@@ -15,7 +15,7 @@
                 <button class="rating-tab-button" onclick="showTab('rating')">Рейтинг</button>
             </div>
             <div class="tournament-info">
-                <div class="tournament-phase" id="currentPhase">Финал - 28.11.2026</div>
+                <div class="tournament-phase" id="currentPhase">Результаты турнира</div>
             </div>
         </header>
 
@@ -24,8 +24,8 @@
             <button class="tab-button" onclick="showTab('day2')">2 день - 12.11.2026</button>
             <button class="tab-button" onclick="showTab('day3')">3 день - 19.11.2026</button>
             <button class="tab-button" onclick="showTab('day4')">4 день - 26.11.2026</button>
-            <button class="tab-button active" onclick="showTab('final')">Финал - 28.11.2026</button>
-            <button class="tab-button" onclick="showTab('blindsAntes')">Блайнды и Анте</button>
+            <button class="tab-button" onclick="showTab('final')">Финал - 28.11.2026</button>
+            <button class="tab-button active" onclick="showTab('tournamentResults')">Результаты турнира</button>
         </div>
 
         <div class="stats" id="mainStats">
@@ -37,11 +37,11 @@
                 <div class="stat-dates">
                     <div class="date-item">
                         <div class="date-label">Следующая игра</div>
-                        <div class="date-value">28.11.2026</div>
+                        <div class="date-value">03.12.2026</div>
                     </div>
                     <div class="date-item">
                         <div class="date-label">Следующий финал</div>
-                        <div class="date-value">28.11.2026</div>
+                        <div class="date-value">19.12.2026</div>
                     </div>
                     <div class="date-item">
                         <div class="date-label">Финал Финалистов</div>
@@ -198,7 +198,7 @@
         </div>
 
         <!-- Финал -->
-        <div id="final" class="tab-content active">
+        <div id="final" class="tab-content">
             <div class="special-tab-content">
                 <h2>🏆 Финал - 28.11.2026 🏆</h2>
                 <div class="special-date">Общая таблица</div>
@@ -224,16 +224,20 @@
             </div>
         </div>
 
-        <!-- Блайнды и Анте -->
-        <div id="blindsAntes" class="tab-content">
+        <!-- Результаты турнира (НОВАЯ СТАРТОВАЯ) -->
+        <div id="tournamentResults" class="tab-content active">
             <div class="special-tab-content">
-                <h2>🎰 Блайнды и Анте 🎰</h2>
-                <div class="special-date">Структура турнира</div>
-                <table class="tournament-table" id="blindsTableElement">
+                <h2>🏆 Результаты турнира 🏆</h2>
+                <div class="special-date">Финальное распределение мест</div>
+                <table class="tournament-table" id="tournamentResultsTableElement">
                     <thead>
-                        <tr><th class="col-num">№</th><th>Время начала</th><th>Время конца</th><th>МБ</th><th>ББ</th><th>Анте</th></tr>
+                        <tr>
+                            <th class="col-num">№</th>
+                            <th class="col-name">Имя</th>
+                            <th class="col-status">Статус</th>
+                        </tr>
                     </thead>
-                    <tbody id="blindsTable"></tbody>
+                    <tbody id="tournamentResultsTable"></tbody>
                 </table>
             </div>
         </div>

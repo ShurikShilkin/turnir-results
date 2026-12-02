@@ -302,6 +302,50 @@ function isMobile() {
     return window.innerWidth <= 768;
 }
 
+// ========== ТАЙМЕР ОБРАТНОГО ОТСЧЕТА ==========
+function startCountdown() {
+    // Целевая дата: 19 декабря 2026 года, 17:00 по московскому времени (UTC+3)
+    const targetDate = new Date("2026-12-19T17:00:00+03:00").getTime();
+
+    const daysEl = document.getElementById("days");
+    const hoursEl = document.getElementById("hours");
+    const minutesEl = document.getElementById("minutes");
+    const secondsEl = document.getElementById("seconds");
+
+    if (!daysEl || !hoursEl || !minutesEl || !secondsEl) return;
+
+    const updateTimer = () => {
+        const now = new Date().getTime();
+        const distance = targetDate - now;
+
+        if (distance < 0) {
+            daysEl.textContent = "00";
+            hoursEl.textContent = "00";
+            minutesEl.textContent = "00";
+            secondsEl.textContent = "00";
+            
+            const titleEl = document.querySelector('.countdown-title');
+            if(titleEl) titleEl.textContent = "🏆 ФИНАЛ ФИНАЛИСТОВ 2026 НАЧАЛСЯ! 🏆";
+            
+            clearInterval(timerInterval);
+            return;
+        }
+
+        const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+        daysEl.textContent = days < 10 ? "0" + days : days;
+        hoursEl.textContent = hours < 10 ? "0" + hours : hours;
+        minutesEl.textContent = minutes < 10 ? "0" + minutes : minutes;
+        secondsEl.textContent = seconds < 10 ? "0" + seconds : seconds;
+    };
+
+    updateTimer();
+    const timerInterval = setInterval(updateTimer, 1000);
+}
+
 // ========== ОТРИСОВКА ==========
 
 function fillSandysResultsTable() {
@@ -537,6 +581,7 @@ function resetTableExpand() {
 
 document.addEventListener('DOMContentLoaded', () => {
     setupAutocomplete();
+    startCountdown();
     
     // Стартовая вкладка - Рейтинг 2026
     showTab('rating2026');

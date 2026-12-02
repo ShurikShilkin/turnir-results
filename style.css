@@ -91,6 +91,75 @@ header h1 {
     text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
 }
 
+/* ===== ТАЙМЕР ===== */
+.countdown-container {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 15px;
+    margin: 20px auto;
+    max-width: 700px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 215, 0, 0.3);
+}
+
+.countdown-title {
+    font-size: 1.3em;
+    color: #FFD700;
+    margin-bottom: 15px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.countdown-timer {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.countdown-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.4);
+    padding: 12px 20px;
+    border-radius: 12px;
+    min-width: 85px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.countdown-item span:first-child {
+    font-size: 2.2em;
+    font-weight: bold;
+    color: #4CAF50;
+    line-height: 1;
+}
+
+.countdown-label {
+    font-size: 0.75em;
+    opacity: 0.8;
+    text-transform: uppercase;
+    margin-top: 8px;
+    letter-spacing: 1px;
+}
+
+@media (max-width: 768px) {
+    .countdown-timer {
+        gap: 10px;
+    }
+    .countdown-item {
+        padding: 8px 12px;
+        min-width: 65px;
+    }
+    .countdown-item span:first-child {
+        font-size: 1.6em;
+    }
+    .countdown-label {
+        font-size: 0.65em;
+    }
+}
+
 .tabs {
     display: flex;
     justify-content: center;

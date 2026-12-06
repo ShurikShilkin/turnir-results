@@ -287,6 +287,109 @@ const rating2026Data = [
     { name: "Александр Гиг", rating: 13 }
 ];
 
+const rating2027Data = [
+    { name: "Оля М", rating: 122 },
+    { name: "Саша Ворчун", rating: 111 },
+    { name: "Костя Львов", rating: 100 },
+    { name: "Зеньята", rating: 77 },
+    { name: "Шурик Шилкин", rating: 57 },
+    { name: "Вадим Святослав", rating: 56 },
+    { name: "Матвей Пригожий", rating: 55 },
+    { name: "Немощь", rating: 54 },
+    { name: "Леон", rating: 52 },
+    { name: "Том", rating: 48 },
+    { name: "Надя Котик", rating: 46 },
+    { name: "Семён Ануфриев", rating: 43 },
+    { name: "Алекса", rating: 38 },
+    { name: "Егор АА 11", rating: 37 },
+    { name: "Лев КК", rating: 34 },
+    { name: "Николай Бурундук", rating: 32 },
+    { name: "Толя П", rating: 26 },
+    { name: "Мгер", rating: 25 },
+    { name: "Тата", rating: 25 },
+    { name: "Аня Жук", rating: 24 },
+    { name: "Антон Жму", rating: 24 },
+    { name: "Роман Егоров", rating: 24 },
+    { name: "Марьям С", rating: 23 },
+    { name: "Полина Матыцына", rating: 23 },
+    { name: "Серёжа П", rating: 20 },
+    { name: "муся", rating: 19 },
+    { name: "Данила йель", rating: 17 },
+    { name: "Федя Наз", rating: 17 },
+    { name: "Саша Коч", rating: 15 },
+    { name: "Богдан А", rating: 15 },
+    { name: "Саша Аист", rating: 15 },
+    { name: "Денис Дон", rating: 13 },
+    { name: "Артём SUB", rating: 13 }
+];
+
+const day1Data = [
+    { name: "Саша Ворчун", entry: 1100, extra: 2000, exit: 42075, win: 38975 },
+    { name: "Оля М", entry: 1100, extra: 0, exit: 9920, win: 8820 },
+    { name: "Костя Львов", entry: 1100, extra: 0, exit: 8145, win: 7045 },
+    { name: "Вадим Святослав", entry: 1100, extra: 2000, exit: 9285, win: 6185 },
+    { name: "Зеньята", entry: 1100, extra: 0, exit: 5200, win: 4100 },
+    { name: "Немощь", entry: 1100, extra: 1000, exit: 5905, win: 3805 },
+    { name: "Егор АА 11", entry: 1100, extra: 3000, exit: 7470, win: 3370 },
+    { name: "Надя Котик", entry: 1100, extra: 1000, exit: 4310, win: 2210 },
+    { name: "Шурик Шилкин", entry: 1100, extra: 0, exit: 3090, win: 1990 },
+    { name: "Матвей Пригожий", entry: 1100, extra: 0, exit: 2825, win: 1725 },
+    { name: "Леон", entry: 1100, extra: 0, exit: 2525, win: 1425 },
+    { name: "Алекса", entry: 1100, extra: 1000, exit: 3200, win: 1100 },
+    { name: "Том", entry: 1100, extra: 0, exit: 1000, win: -100 },
+    { name: "Аня Жук", entry: 1100, extra: 4000, exit: 5000, win: -100 },
+    { name: "Лев КК", entry: 1100, extra: 1000, exit: 1630, win: -470 },
+    { name: "Семён Ануфриев", entry: 1100, extra: 0, exit: 0, win: -1100 },
+    { name: "Николай Бурундук", entry: 1100, extra: 1000, exit: 0, win: -2100 },
+    { name: "Толя П", entry: 1100, extra: 2000, exit: 990, win: -2110 },
+    { name: "Мгер", entry: 1100, extra: 2000, exit: 925, win: -2175 },
+    { name: "Тата", entry: 1100, extra: 2000, exit: 0, win: -3100 },
+    { name: "Антон Жму", entry: 1100, extra: 2000, exit: 0, win: -3100 },
+    { name: "Роман Егоров", entry: 1100, extra: 2000, exit: 0, win: -3100 },
+    { name: "Марьям С", entry: 1100, extra: 2000, exit: 0, win: -3100 },
+    { name: "Полина Матыцына", entry: 1100, extra: 2000, exit: 0, win: -3100 },
+    { name: "Серёжа П", entry: 1100, extra: 3000, exit: 785, win: -3315 },
+    { name: "муся", entry: 1100, extra: 3000, exit: 0, win: -4100 },
+    { name: "Данила йель", entry: 1100, extra: 4000, exit: 0, win: -5100 },
+    { name: "Федя Наз", entry: 1100, extra: 4000, exit: 0, win: -5100 },
+    { name: "Саша Коч", entry: 1100, extra: 6000, exit: 1930, win: -5170 },
+    { name: "Богдан А", entry: 1100, extra: 5000, exit: 140, win: -5960 },
+    { name: "Саша Аист", entry: 1100, extra: 5000, exit: 0, win: -6100 },
+    { name: "Денис Дон", entry: 1100, extra: 7000, exit: 0, win: -8100 },
+    { name: "Артём SUB", entry: 1100, extra: 7000, exit: 0, win: -8100 }
+];
+
+const day2Data = [];
+const day3Data = [];
+const day4Data = [];
+
+const huntingData = [
+    { name: "Оля М", value: 1500 },
+    { name: "Саша Ворчун", value: 1400 },
+    { name: "Костя Львов", value: 1300 },
+    { name: "Зеньята", value: 1200 },
+    { name: "Шурик Шилкин", value: 1100 },
+    { name: "Вадим Святослав", value: 1000 },
+    { name: "Матвей Пригожий", value: 800 },
+    { name: "Немощь", value: 800 },
+    { name: "Леон", value: 800 },
+    { name: "Том", value: 800 },
+    { name: "Надя Котик", value: 600 },
+    { name: "Семён Ануфриев", value: 600 },
+    { name: "Алекса", value: 600 },
+    { name: "Егор АА 11", value: 600 },
+    { name: "Лев КК", value: 600 },
+    { name: "Николай Бурундук", value: 400 },
+    { name: "Толя П", value: 400 },
+    { name: "Мгер", value: 400 },
+    { name: "Тата", value: 400 },
+    { name: "Аня Жук", value: 400 },
+    { name: "Антон Жму", value: 400 },
+    { name: "Роман Егоров", value: 400 },
+    { name: "Марьям С", value: 400 },
+    { name: "Полина Матыцына", value: 400 }
+];
+
 // ========== ГЛОБАЛЬНЫЕ ПЕРЕМЕННЫЕ ==========
 let currentSearchTerm = '';
 
@@ -304,7 +407,6 @@ function isMobile() {
 
 // ========== ТАЙМЕР ОБРАТНОГО ОТСЧЕТА ==========
 function startCountdown() {
-    // Целевая дата: 19 декабря 2026 года, 17:00 по московскому времени (UTC+3)
     const targetDate = new Date("2026-12-19T17:00:00+03:00").getTime();
 
     const daysEl = document.getElementById("days");
@@ -446,6 +548,236 @@ function fillRating2026Table() {
     document.getElementById('averageStack').textContent = '0';
 }
 
+function fillRating2027Table() {
+    const tbody = document.getElementById('rating2027Table');
+    if (!tbody) return;
+
+    const filteredData = currentSearchTerm === ''
+        ? rating2027Data
+        : rating2027Data.filter(p => p.name.toLowerCase().includes(currentSearchTerm));
+
+    const searchResults = document.getElementById('searchResults');
+    const resultsCount = document.getElementById('resultsCount');
+    if (currentSearchTerm === '') searchResults.style.display = 'none';
+    else {
+        searchResults.style.display = 'block';
+        resultsCount.textContent = filteredData.length;
+    }
+
+    tbody.innerHTML = '';
+
+    filteredData.forEach((item, index) => {
+        const realPosition = index + 1;
+        const isTop25 = realPosition <= 25;
+        let rowClass = isTop25 ? 'rating-highlight' : '';
+
+        const isSearchMatch = currentSearchTerm !== '' && item.name.toLowerCase().includes(currentSearchTerm);
+        if (isSearchMatch) rowClass += ' search-highlight';
+
+        const row = tbody.insertRow();
+        row.className = rowClass;
+
+        row.insertCell(0).innerHTML = realPosition;
+        row.insertCell(1).innerHTML = item.name;
+        row.insertCell(2).innerHTML = item.rating;
+    });
+
+    document.getElementById('totalPlayers').textContent = filteredData.length;
+    document.getElementById('averageStack').textContent = '0';
+}
+
+function fillDay1Table() {
+    const tbody = document.getElementById('day1Table');
+    if (!tbody) return;
+
+    const sortedData = [...day1Data].sort((a, b) => b.win - a.win);
+    const filteredData = currentSearchTerm === ''
+        ? sortedData
+        : sortedData.filter(p => p.name.toLowerCase().includes(currentSearchTerm));
+
+    const searchResults = document.getElementById('searchResults');
+    const resultsCount = document.getElementById('resultsCount');
+    if (currentSearchTerm === '') searchResults.style.display = 'none';
+    else {
+        searchResults.style.display = 'block';
+        resultsCount.textContent = filteredData.length;
+    }
+
+    const mobile = isMobile();
+    const table = document.getElementById('day1TableElement');
+    const isExpanded = table ? table.classList.contains('expanded') : false;
+    const hideExtraColumns = mobile && !isExpanded;
+
+    tbody.innerHTML = '';
+
+    filteredData.forEach((item) => {
+        const realPosition = sortedData.findIndex(d => d.name === item.name) + 1;
+        const row = tbody.insertRow();
+
+        row.insertCell(0).innerHTML = realPosition;
+        row.insertCell(1).innerHTML = item.name;
+        row.insertCell(2).innerHTML = formatNumber(item.entry);
+        row.insertCell(3).innerHTML = formatNumber(item.extra);
+        row.insertCell(4).innerHTML = formatNumber(item.exit);
+
+        const winCell = row.insertCell(5);
+        winCell.innerHTML = formatNumber(item.win);
+        if (item.win > 0) winCell.className = 'positive-result';
+        else if (item.win < 0) winCell.className = 'negative-result';
+
+        if (hideExtraColumns) {
+            for (let i = 2; i <= 4; i++) if (row.cells[i]) row.cells[i].style.display = 'none';
+        }
+    });
+
+    const thead = document.querySelector('#day1TableElement thead');
+    if (thead && hideExtraColumns) {
+        const headers = thead.querySelectorAll('th');
+        for (let i = 2; i <= 4; i++) if (headers[i]) headers[i].style.display = 'none';
+    } else if (thead) {
+        const headers = thead.querySelectorAll('th');
+        for (let i = 2; i <= 4; i++) if (headers[i]) headers[i].style.display = '';
+    }
+
+    document.getElementById('totalPlayers').textContent = filteredData.length;
+    const totalSum = day1Data.reduce((sum, p) => sum + p.win, 0);
+    const avgStack = Math.round(totalSum / day1Data.length);
+    document.getElementById('averageStack').textContent = formatNumber(avgStack);
+}
+
+function fillResultsTable() {
+    const tbody = document.getElementById('resultsTable');
+    if (!tbody) return;
+
+    const nameSet = new Set();
+    day1Data.forEach(p => nameSet.add(p.name));
+
+    const results = [];
+    nameSet.forEach(name => {
+        const d1 = day1Data.find(p => p.name === name);
+        const day1Win = d1 ? d1.win : 0;
+        results.push({
+            name: name,
+            day1: day1Win,
+            day2: 0,
+            day3: 0,
+            day4: 0,
+            total: day1Win
+        });
+    });
+
+    results.sort((a, b) => b.total - a.total);
+
+    const filteredData = currentSearchTerm === ''
+        ? results
+        : results.filter(p => p.name.toLowerCase().includes(currentSearchTerm));
+
+    const searchResults = document.getElementById('searchResults');
+    const resultsCount = document.getElementById('resultsCount');
+    if (currentSearchTerm === '') searchResults.style.display = 'none';
+    else {
+        searchResults.style.display = 'block';
+        resultsCount.textContent = filteredData.length;
+    }
+
+    const mobile = isMobile();
+    const table = document.getElementById('resultsTableElement');
+    const isExpanded = table ? table.classList.contains('expanded') : false;
+    const hideExtraColumns = mobile && !isExpanded;
+
+    tbody.innerHTML = '';
+
+    filteredData.forEach((item) => {
+        const realPosition = results.findIndex(r => r.name === item.name) + 1;
+        
+        // Всем ставим NEW, так как это первая игра
+        let changeHtml = '<div class="position-change position-new">NEW</div>';
+
+        const row = tbody.insertRow();
+
+        row.insertCell(0).innerHTML = realPosition;
+        row.insertCell(1).innerHTML = item.name;
+        row.insertCell(2).innerHTML = changeHtml;
+
+        const d1Cell = row.insertCell(3);
+        d1Cell.innerHTML = formatNumber(item.day1);
+        if (item.day1 > 0) d1Cell.className = 'positive-result';
+        else if (item.day1 < 0) d1Cell.className = 'negative-result';
+
+        const d2Cell = row.insertCell(4);
+        d2Cell.innerHTML = formatNumber(item.day2);
+        if (item.day2 > 0) d2Cell.className = 'positive-result';
+        else if (item.day2 < 0) d2Cell.className = 'negative-result';
+
+        const d3Cell = row.insertCell(5);
+        d3Cell.innerHTML = formatNumber(item.day3);
+        if (item.day3 > 0) d3Cell.className = 'positive-result';
+        else if (item.day3 < 0) d3Cell.className = 'negative-result';
+
+        const d4Cell = row.insertCell(6);
+        d4Cell.innerHTML = formatNumber(item.day4);
+        if (item.day4 > 0) d4Cell.className = 'positive-result';
+        else if (item.day4 < 0) d4Cell.className = 'negative-result';
+
+        const totalCell = row.insertCell(7);
+        totalCell.innerHTML = formatNumber(item.total);
+        if (item.total > 0) totalCell.className = 'positive-result';
+        else if (item.total < 0) totalCell.className = 'negative-result';
+
+        if (hideExtraColumns) {
+            for (let i = 2; i <= 6; i++) if (row.cells[i]) row.cells[i].style.display = 'none';
+        }
+    });
+
+    const thead = document.querySelector('#resultsTableElement thead');
+    if (thead && hideExtraColumns) {
+        const headers = thead.querySelectorAll('th');
+        for (let i = 2; i <= 6; i++) if (headers[i]) headers[i].style.display = 'none';
+    } else if (thead) {
+        const headers = thead.querySelectorAll('th');
+        for (let i = 2; i <= 6; i++) if (headers[i]) headers[i].style.display = '';
+    }
+
+    document.getElementById('totalPlayers').textContent = filteredData.length;
+    document.getElementById('averageStack').textContent = '0';
+}
+
+function fillHuntingTable() {
+    const tbody = document.getElementById('huntingTable');
+    if (!tbody) return;
+
+    const filteredData = currentSearchTerm === ''
+        ? huntingData
+        : huntingData.filter(p => p.name.toLowerCase().includes(currentSearchTerm));
+
+    const searchResults = document.getElementById('searchResults');
+    const resultsCount = document.getElementById('resultsCount');
+    if (currentSearchTerm === '') searchResults.style.display = 'none';
+    else {
+        searchResults.style.display = 'block';
+        resultsCount.textContent = filteredData.length;
+    }
+
+    tbody.innerHTML = '';
+
+    filteredData.forEach((item) => {
+        const realIndex = huntingData.findIndex(h => h.name === item.name);
+        const realPosition = realIndex + 1;
+
+        const isSearchMatch = currentSearchTerm !== '' && item.name.toLowerCase().includes(currentSearchTerm);
+        const rowClass = isSearchMatch ? 'search-highlight' : '';
+
+        const row = tbody.insertRow();
+        row.className = rowClass;
+
+        row.insertCell(0).innerHTML = realPosition;
+        row.insertCell(1).innerHTML = item.name;
+        row.insertCell(2).innerHTML = formatNumber(item.value);
+    });
+
+    document.getElementById('totalPlayers').textContent = filteredData.length;
+}
+
 function fillEmptyTab() {
     document.getElementById('totalPlayers').textContent = 0;
     document.getElementById('averageStack').textContent = '0';
@@ -459,6 +791,10 @@ function performSearch() {
 
     if (activeTab.id === 'sandysResults') fillSandysResultsTable();
     else if (activeTab.id === 'rating2026') fillRating2026Table();
+    else if (activeTab.id === 'rating2027') fillRating2027Table();
+    else if (activeTab.id === 'day1') fillDay1Table();
+    else if (activeTab.id === 'results') fillResultsTable();
+    else if (activeTab.id === 'hunting') fillHuntingTable();
     else fillEmptyTab();
 }
 
@@ -468,7 +804,10 @@ function setupAutocomplete() {
 
     const allPlayers = [...new Set([
         ...sandysResultsData.map(p => p.name),
-        ...rating2026Data.map(p => p.name)
+        ...rating2026Data.map(p => p.name),
+        ...rating2027Data.map(p => p.name),
+        ...day1Data.map(p => p.name),
+        ...huntingData.map(p => p.name)
     ])].sort();
 
     input.addEventListener('input', (e) => {
@@ -532,7 +871,8 @@ function showTab(tabName) {
         'day2': '2 День 10.12.2026',
         'day3': '3 День 17.12.2026',
         'day4': '4 День 24.12.2026',
-        'results': 'Результаты'
+        'results': 'Результаты',
+        'hunting': 'Охота за головами'
     };
     document.getElementById('currentPhase').textContent = phases[tabName] || 'Межсезонка';
 
@@ -541,7 +881,7 @@ function showTab(tabName) {
     document.getElementById('searchResults').style.display = 'none';
     
     const expandBtn = document.querySelector('.expand-button');
-    if (tabName === 'rating2026' || tabName === 'sandysResults') {
+    if (tabName === 'rating2026' || tabName === 'sandysResults' || tabName === 'day1' || tabName === 'results') {
         expandBtn.style.display = 'block';
     } else {
         expandBtn.style.display = 'none';
@@ -551,6 +891,10 @@ function showTab(tabName) {
 
     if (tabName === 'sandysResults') fillSandysResultsTable();
     else if (tabName === 'rating2026') fillRating2026Table();
+    else if (tabName === 'rating2027') fillRating2027Table();
+    else if (tabName === 'day1') fillDay1Table();
+    else if (tabName === 'results') fillResultsTable();
+    else if (tabName === 'hunting') fillHuntingTable();
     else fillEmptyTab();
 }
 
@@ -569,6 +913,8 @@ function toggleTableExpand() {
 
     if (activeTab.id === 'rating2026') fillRating2026Table();
     else if (activeTab.id === 'sandysResults') fillSandysResultsTable();
+    else if (activeTab.id === 'day1') fillDay1Table();
+    else if (activeTab.id === 'results') fillResultsTable();
 }
 
 function resetTableExpand() {
@@ -583,8 +929,8 @@ document.addEventListener('DOMContentLoaded', () => {
     setupAutocomplete();
     startCountdown();
     
-    // Стартовая вкладка - Рейтинг 2026
-    showTab('rating2026');
+    // Стартовая вкладка - 1 день
+    showTab('day1');
 
     document.getElementById('clearSearch').addEventListener('click', () => {
         document.getElementById('searchInput').value = '';
@@ -598,6 +944,8 @@ document.addEventListener('DOMContentLoaded', () => {
         if (activeTab) {
             if (activeTab.id === 'rating2026') fillRating2026Table();
             else if (activeTab.id === 'sandysResults') fillSandysResultsTable();
+            else if (activeTab.id === 'day1') fillDay1Table();
+            else if (activeTab.id === 'results') fillResultsTable();
         }
     });
 });

@@ -18,7 +18,7 @@
                 </div>
             </div>
             <div class="tournament-info">
-                <div class="tournament-phase" id="currentPhase">Рейтинг 2026</div>
+                <div class="tournament-phase" id="currentPhase">1 день - 03.12.2026</div>
             </div>
         </header>
 
@@ -34,11 +34,12 @@
         </div>
 
         <div class="tabs" id="mainTabs">
-            <button class="tab-button" onclick="showTab('day1')">1 день - 03.12.2026</button>
+            <button class="tab-button active" onclick="showTab('day1')">1 день - 03.12.2026</button>
             <button class="tab-button" onclick="showTab('day2')">2 день - 10.12.2026</button>
             <button class="tab-button" onclick="showTab('day3')">3 день - 17.12.2026</button>
             <button class="tab-button" onclick="showTab('day4')">4 день - 24.12.2026</button>
             <button class="tab-button" onclick="showTab('results')">Результаты</button>
+            <button class="tab-button" onclick="showTab('hunting')">Охота за головами</button>
         </div>
 
         <div class="stats" id="mainStats">
@@ -50,7 +51,7 @@
                 <div class="stat-dates">
                     <div class="date-item">
                         <div class="date-label">Следующая игра</div>
-                        <div class="date-value">03.12.2026</div>
+                        <div class="date-value">10.12.2026</div>
                     </div>
                     <div class="date-item">
                         <div class="date-label">Следующий финал</div>
@@ -96,7 +97,7 @@
         </div>
 
         <!-- Рейтинг 2026 -->
-        <div id="rating2026" class="tab-content active">
+        <div id="rating2026" class="tab-content">
             <div class="rating-header"><h2>Рейтинг 2026 года</h2></div>
             <table class="tournament-table" id="rating2026TableElement">
                 <thead>
@@ -112,27 +113,99 @@
 
         <!-- Рейтинг 2027 -->
         <div id="rating2027" class="tab-content">
-            <div class="empty-tab-message">
-                <h2>Рейтинг 2027 года</h2>
-                <p>⏳ Данные появятся после игры 03.12.2026</p>
+            <div class="rating-header"><h2>Рейтинг 2027 года</h2></div>
+            <table class="tournament-table" id="rating2027TableElement">
+                <thead>
+                    <tr>
+                        <th class="col-num">№</th>
+                        <th class="col-name">Имя</th>
+                        <th class="col-rating">Рейтинг</th>
+                    </tr>
+                </thead>
+                <tbody id="rating2027Table"></tbody>
+            </table>
+        </div>
+
+        <!-- 1 день -->
+        <div id="day1" class="tab-content active">
+            <div class="special-tab-content">
+                <h2>📅 1 день - 03.12.2026</h2>
+                <div class="special-date">Результаты игры</div>
+                <table class="tournament-table" id="day1TableElement">
+                    <thead>
+                        <tr>
+                            <th class="col-num">№</th>
+                            <th class="col-name">Имя</th>
+                            <th class="mobile-hide">Вход</th>
+                            <th class="mobile-hide">Добор</th>
+                            <th class="mobile-hide">Выход</th>
+                            <th class="col-total">Выигрыш</th>
+                        </tr>
+                    </thead>
+                    <tbody id="day1Table"></tbody>
+                </table>
             </div>
         </div>
 
-        <!-- Дни и Результаты (пустые заглушки) -->
-        <div id="day1" class="tab-content">
-            <div class="empty-tab-message"><h2>📅 1 день - 03.12.2026</h2><p>⏳ Результаты появятся после игры 03.12.2026</p></div>
-        </div>
+        <!-- 2 день -->
         <div id="day2" class="tab-content">
-            <div class="empty-tab-message"><h2>📅 2 день - 10.12.2026</h2><p>⏳ Результаты появятся после игры 10.12.2026</p></div>
+            <div class="empty-tab-message">
+                <h2>📅 2 день - 10.12.2026</h2>
+                <p>⏳ Данные появятся после игры 10.12.2026</p>
+            </div>
         </div>
+
+        <!-- 3 день -->
         <div id="day3" class="tab-content">
-            <div class="empty-tab-message"><h2>📅 3 день - 17.12.2026</h2><p>⏳ Результаты появятся после игры 17.12.2026</p></div>
+            <div class="empty-tab-message">
+                <h2>📅 3 день - 17.12.2026</h2>
+                <p>⏳ Данные появятся после игры 17.12.2026</p>
+            </div>
         </div>
+
+        <!-- 4 день -->
         <div id="day4" class="tab-content">
-            <div class="empty-tab-message"><h2>📅 4 день - 24.12.2026</h2><p>⏳ Результаты появятся после игры 24.12.2026</p></div>
+            <div class="empty-tab-message">
+                <h2>📅 4 день - 24.12.2026</h2>
+                <p>⏳ Данные появятся после игры 24.12.2026</p>
+            </div>
         </div>
+
+        <!-- Результаты -->
         <div id="results" class="tab-content">
-            <div class="empty-tab-message"><h2>🏆 Результаты</h2><p>⏳ Результаты появятся после игры 03.12.2026</p></div>
+            <div class="special-tab-content">
+                <h2>🏆 Результаты 🏆</h2>
+                <div class="special-date">Общая таблица</div>
+                <table class="tournament-table" id="resultsTableElement">
+                    <thead>
+                        <tr>
+                            <th class="col-num">№</th>
+                            <th class="col-name">Имя</th>
+                            <th class="mobile-hide">▲▼</th>
+                            <th class="mobile-hide">1 день</th>
+                            <th class="mobile-hide">2 день</th>
+                            <th class="mobile-hide">3 день</th>
+                            <th class="mobile-hide">4 день</th>
+                            <th class="col-total">Итоги</th>
+                        </tr>
+                    </thead>
+                    <tbody id="resultsTable"></tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Охота за головами -->
+        <div id="hunting" class="tab-content">
+            <div class="special-tab-content">
+                <h2>🏆 Охота за головами 🏆</h2>
+                <div class="special-date">Актуальные номиналы</div>
+                <table class="tournament-table" id="huntingTableElement">
+                    <thead>
+                        <tr><th class="col-num">№</th><th class="col-name">Имя</th><th class="col-value">Цена</th></tr>
+                    </thead>
+                    <tbody id="huntingTable"></tbody>
+                </table>
+            </div>
         </div>
     </div>
     <script src="script.js"></script>

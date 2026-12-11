@@ -18,7 +18,7 @@
                 </div>
             </div>
             <div class="tournament-info">
-                <div class="tournament-phase" id="currentPhase">1 день - 03.12.2026</div>
+                <div class="tournament-phase" id="currentPhase">2 день - 10.12.2026</div>
             </div>
         </header>
 
@@ -34,8 +34,8 @@
         </div>
 
         <div class="tabs" id="mainTabs">
-            <button class="tab-button active" onclick="showTab('day1')">1 день - 03.12.2026</button>
-            <button class="tab-button" onclick="showTab('day2')">2 день - 10.12.2026</button>
+            <button class="tab-button" onclick="showTab('day1')">1 день - 03.12.2026</button>
+            <button class="tab-button active" onclick="showTab('day2')">2 день - 10.12.2026</button>
             <button class="tab-button" onclick="showTab('day3')">3 день - 17.12.2026</button>
             <button class="tab-button" onclick="showTab('day4')">4 день - 24.12.2026</button>
             <button class="tab-button" onclick="showTab('results')">Результаты</button>
@@ -51,7 +51,7 @@
                 <div class="stat-dates">
                     <div class="date-item">
                         <div class="date-label">Следующая игра</div>
-                        <div class="date-value">10.12.2026</div>
+                        <div class="date-value">17.12.2026</div>
                     </div>
                     <div class="date-item">
                         <div class="date-label">Следующий финал</div>
@@ -119,7 +119,13 @@
                     <tr>
                         <th class="col-num">№</th>
                         <th class="col-name">Имя</th>
-                        <th class="col-rating">Рейтинг</th>
+                        <th class="mobile-hide">▲▼</th>
+                        <th class="mobile-hide">Пред. рейтинг</th>
+                        <th class="mobile-hide">Посещения</th>
+                        <th class="mobile-hide">Добавка</th>
+                        <th class="mobile-hide">Рейтинг</th>
+                        <th class="mobile-hide">Доп. баллы</th>
+                        <th class="col-total">Итог</th>
                     </tr>
                 </thead>
                 <tbody id="rating2027Table"></tbody>
@@ -127,7 +133,7 @@
         </div>
 
         <!-- 1 день -->
-        <div id="day1" class="tab-content active">
+        <div id="day1" class="tab-content">
             <div class="special-tab-content">
                 <h2>📅 1 день - 03.12.2026</h2>
                 <div class="special-date">Результаты игры</div>
@@ -148,10 +154,23 @@
         </div>
 
         <!-- 2 день -->
-        <div id="day2" class="tab-content">
-            <div class="empty-tab-message">
+        <div id="day2" class="tab-content active">
+            <div class="special-tab-content">
                 <h2>📅 2 день - 10.12.2026</h2>
-                <p>⏳ Данные появятся после игры 10.12.2026</p>
+                <div class="special-date">Результаты игры</div>
+                <table class="tournament-table" id="day2TableElement">
+                    <thead>
+                        <tr>
+                            <th class="col-num">№</th>
+                            <th class="col-name">Имя</th>
+                            <th class="mobile-hide">Вход</th>
+                            <th class="mobile-hide">Добор</th>
+                            <th class="mobile-hide">Выход</th>
+                            <th class="col-total">Выигрыш</th>
+                        </tr>
+                    </thead>
+                    <tbody id="day2Table"></tbody>
+                </table>
             </div>
         </div>
 

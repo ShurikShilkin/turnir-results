@@ -288,39 +288,43 @@ const rating2026Data = [
 ];
 
 const rating2027Data = [
-    { name: "Оля М", rating: 122 },
-    { name: "Саша Ворчун", rating: 111 },
-    { name: "Костя Львов", rating: 100 },
-    { name: "Зеньята", rating: 77 },
-    { name: "Шурик Шилкин", rating: 57 },
-    { name: "Вадим Святослав", rating: 56 },
-    { name: "Матвей Пригожий", rating: 55 },
-    { name: "Немощь", rating: 54 },
-    { name: "Леон", rating: 52 },
-    { name: "Том", rating: 48 },
-    { name: "Надя Котик", rating: 46 },
-    { name: "Семён Ануфриев", rating: 43 },
-    { name: "Алекса", rating: 38 },
-    { name: "Егор АА 11", rating: 37 },
-    { name: "Лев КК", rating: 34 },
-    { name: "Николай Бурундук", rating: 32 },
-    { name: "Толя П", rating: 26 },
-    { name: "Мгер", rating: 25 },
-    { name: "Тата", rating: 25 },
-    { name: "Аня Жук", rating: 24 },
-    { name: "Антон Жму", rating: 24 },
-    { name: "Роман Егоров", rating: 24 },
-    { name: "Марьям С", rating: 23 },
-    { name: "Полина Матыцына", rating: 23 },
-    { name: "Серёжа П", rating: 20 },
-    { name: "муся", rating: 19 },
-    { name: "Данила йель", rating: 17 },
-    { name: "Федя Наз", rating: 17 },
-    { name: "Саша Коч", rating: 15 },
-    { name: "Богдан А", rating: 15 },
-    { name: "Саша Аист", rating: 15 },
-    { name: "Денис Дон", rating: 13 },
-    { name: "Артём SUB", rating: 13 }
+    { name: "Оля М", prev: 122, visits: 2, add: 0 },
+    { name: "Саша Ворчун", prev: 111, visits: 2, add: 35 },
+    { name: "Костя Львов", prev: 100, visits: 2, add: 36 },
+    { name: "Зеньята", prev: 77, visits: 2, add: 20 },
+    { name: "Шурик Шилкин", prev: 57, visits: 2, add: 137 },
+    { name: "Вадим Святослав", prev: 56, visits: 2, add: 13 },
+    { name: "Матвей Пригожий", prev: 55, visits: 1, add: 0 },
+    { name: "Немощь", prev: 54, visits: 2, add: 25 },
+    { name: "Леон", prev: 52, visits: 2, add: 69 },
+    { name: "Том", prev: 48, visits: 1, add: 0 },
+    { name: "Надя Котик", prev: 46, visits: 2, add: 27 },
+    { name: "Семён Ануфриев", prev: 43, visits: 2, add: 16 },
+    { name: "Алекса", prev: 38, visits: 1, add: 0 },
+    { name: "Егор АА 11", prev: 37, visits: 2, add: 16 },
+    { name: "Лев КК", prev: 34, visits: 1, add: 0 },
+    { name: "Николай Бурундук", prev: 32, visits: 1, add: 0 },
+    { name: "Толя П", prev: 26, visits: 1, add: 0 },
+    { name: "Мгер", prev: 25, visits: 1, add: 0 },
+    { name: "Тата", prev: 25, visits: 1, add: 0 },
+    { name: "Аня Жук", prev: 24, visits: 2, add: 49 },
+    { name: "Антон Жму", prev: 24, visits: 1, add: 0 },
+    { name: "Роман Егоров", prev: 24, visits: 1, add: 0 },
+    { name: "Марьям С", prev: 23, visits: 1, add: 0 },
+    { name: "Полина Матыцына", prev: 23, visits: 1, add: 0 },
+    { name: "Серёжа П", prev: 20, visits: 1, add: 0 },
+    { name: "муся", prev: 19, visits: 1, add: 0 },
+    { name: "Федя Наз", prev: 17, visits: 2, add: 15 },
+    { name: "Данила йель", prev: 17, visits: 2, add: 14 },
+    { name: "Богдан А", prev: 15, visits: 2, add: 63 },
+    { name: "Саша Коч", prev: 15, visits: 2, add: 41 },
+    { name: "Саша Аист", prev: 15, visits: 1, add: 0 },
+    { name: "Денис Дон", prev: 13, visits: 2, add: 51 },
+    { name: "Артём SUB", prev: 13, visits: 2, add: 35 },
+    { name: "Леша К", prev: 0, visits: 1, add: 40 },
+    { name: "Давид Мур", prev: 0, visits: 1, add: 29 },
+    { name: "Евген", prev: 0, visits: 1, add: 24 },
+    { name: "Илья Теклис", prev: 0, visits: 1, add: 18 }
 ];
 
 const day1Data = [
@@ -359,35 +363,58 @@ const day1Data = [
     { name: "Артём SUB", entry: 1100, extra: 7000, exit: 0, win: -8100 }
 ];
 
-const day2Data = [];
+const day2Data = [
+    { name: "Шурик Шилкин", entry: 1100, extra: 0, exit: 19895, win: 18795 },
+    { name: "Богдан А", entry: 1100, extra: 2000, exit: 11540, win: 8440 },
+    { name: "Денис Дон", entry: 1100, extra: 2000, exit: 10480, win: 7380 },
+    { name: "Леон", entry: 1100, extra: 0, exit: 8175, win: 7075 },
+    { name: "Артём SUB", entry: 1100, extra: 3000, exit: 9540, win: 5440 },
+    { name: "Костя Львов", entry: 1100, extra: 2000, exit: 6520, win: 3420 },
+    { name: "Надя Котик", entry: 1100, extra: 4000, exit: 7745, win: 2645 },
+    { name: "Аня Жук", entry: 1100, extra: 0, exit: 3655, win: 2555 },
+    { name: "Саша Ворчун", entry: 1100, extra: 1000, exit: 3745, win: 1645 },
+    { name: "Немощь", entry: 1100, extra: 3000, exit: 5220, win: 1120 },
+    { name: "Саша Коч", entry: 1100, extra: 0, exit: 0, win: -1100 },
+    { name: "Леша К", entry: 1100, extra: 0, exit: 0, win: -1100 },
+    { name: "Давид Мур", entry: 1100, extra: 1000, exit: 0, win: -2100 },
+    { name: "Евген", entry: 1100, extra: 2000, exit: 0, win: -3100 },
+    { name: "Семён Ануфриев", entry: 1100, extra: 7000, exit: 4645, win: -3455 },
+    { name: "Зеньята", entry: 1100, extra: 3000, exit: 0, win: -4100 },
+    { name: "Илья Теклис", entry: 1100, extra: 4000, exit: 865, win: -4235 },
+    { name: "Егор АА 11", entry: 1100, extra: 5000, exit: 1475, win: -4625 },
+    { name: "Федя Наз", entry: 1100, extra: 5000, exit: 0, win: -6100 },
+    { name: "Данила йель", entry: 1100, extra: 6000, exit: 0, win: -7100 },
+    { name: "Вадим Святослав", entry: 1100, extra: 7000, exit: 0, win: -8100 }
+];
+
 const day3Data = [];
 const day4Data = [];
 
 const huntingData = [
-    { name: "Оля М", value: 1500 },
+    { name: "Шурик Шилкин", value: 1500 },
     { name: "Саша Ворчун", value: 1400 },
     { name: "Костя Львов", value: 1300 },
-    { name: "Зеньята", value: 1200 },
-    { name: "Шурик Шилкин", value: 1100 },
-    { name: "Вадим Святослав", value: 1000 },
-    { name: "Матвей Пригожий", value: 800 },
+    { name: "Оля М", value: 1200 },
+    { name: "Леон", value: 1100 },
+    { name: "Зеньята", value: 1000 },
     { name: "Немощь", value: 800 },
-    { name: "Леон", value: 800 },
-    { name: "Том", value: 800 },
-    { name: "Надя Котик", value: 600 },
+    { name: "Богдан А", value: 800 },
+    { name: "Аня Жук", value: 800 },
+    { name: "Надя Котик", value: 800 },
+    { name: "Вадим Святослав", value: 600 },
+    { name: "Денис Дон", value: 600 },
     { name: "Семён Ануфриев", value: 600 },
-    { name: "Алекса", value: 600 },
-    { name: "Егор АА 11", value: 600 },
-    { name: "Лев КК", value: 600 },
+    { name: "Саша Коч", value: 600 },
+    { name: "Матвей Пригожий", value: 600 },
+    { name: "Егор АА 11", value: 400 },
+    { name: "Артём SUB", value: 400 },
+    { name: "Том", value: 400 },
+    { name: "Леша К", value: 400 },
+    { name: "Алекса", value: 400 },
+    { name: "Лев КК", value: 400 },
+    { name: "Федя Наз", value: 400 },
     { name: "Николай Бурундук", value: 400 },
-    { name: "Толя П", value: 400 },
-    { name: "Мгер", value: 400 },
-    { name: "Тата", value: 400 },
-    { name: "Аня Жук", value: 400 },
-    { name: "Антон Жму", value: 400 },
-    { name: "Роман Егоров", value: 400 },
-    { name: "Марьям С", value: 400 },
-    { name: "Полина Матыцына", value: 400 }
+    { name: "Данила йель", value: 400 }
 ];
 
 // ========== ГЛОБАЛЬНЫЕ ПЕРЕМЕННЫЕ ==========
@@ -525,8 +552,8 @@ function fillRating2026Table() {
 
     filteredData.forEach((item, index) => {
         const realPosition = index + 1;
-        const isTop20 = realPosition <= 20;
-        let rowClass = isTop20 ? 'rating-highlight' : '';
+        const isHighlight = realPosition <= 20 || realPosition === 20;
+        let rowClass = isHighlight ? 'rating-highlight' : '';
 
         const isSearchMatch = currentSearchTerm !== '' && item.name.toLowerCase().includes(currentSearchTerm);
         if (isSearchMatch) rowClass += ' search-highlight';
@@ -552,9 +579,42 @@ function fillRating2027Table() {
     const tbody = document.getElementById('rating2027Table');
     if (!tbody) return;
 
+    // Считаем рейтинг и итог для каждого
+    const processedData = rating2027Data.map(item => {
+        const currentRating = item.prev + item.add;
+        const total = currentRating + 0;
+        return { ...item, currentRating, total };
+    }).sort((a, b) => b.total - a.total);
+
+    // Считаем разницу позиций (только для тех, у кого prev > 0)
+    const oldSorted = [...rating2027Data].filter(p => p.prev > 0).sort((a, b) => b.prev - a.prev).map((p, idx) => ({ name: p.name, position: idx + 1 }));
+    const changes = new Map();
+    
+    processedData.forEach((player, newIdx) => {
+        if (player.prev === 0) {
+            changes.set(player.name, { type: 'new', change: 0 });
+            return;
+        }
+
+        const oldPlayer = oldSorted.find(p => p.name === player.name);
+        if (!oldPlayer) {
+            changes.set(player.name, { type: 'new', change: 0 });
+        } else {
+            const oldIdx = oldPlayer.position - 1;
+            // Ищем позицию в новом списке только среди тех, у кого был рейтинг
+            const newSortedWithPrev = processedData.filter(p => p.prev > 0);
+            const newIdxWithPrev = newSortedWithPrev.findIndex(p => p.name === player.name);
+            
+            const diff = oldIdx - newIdxWithPrev;
+            if (diff > 0) changes.set(player.name, { type: 'up', change: diff });
+            else if (diff < 0) changes.set(player.name, { type: 'down', change: Math.abs(diff) });
+            else changes.set(player.name, { type: 'same', change: 0 });
+        }
+    });
+
     const filteredData = currentSearchTerm === ''
-        ? rating2027Data
-        : rating2027Data.filter(p => p.name.toLowerCase().includes(currentSearchTerm));
+        ? processedData
+        : processedData.filter(p => p.name.toLowerCase().includes(currentSearchTerm));
 
     const searchResults = document.getElementById('searchResults');
     const resultsCount = document.getElementById('resultsCount');
@@ -564,33 +624,70 @@ function fillRating2027Table() {
         resultsCount.textContent = filteredData.length;
     }
 
+    const mobile = isMobile();
+    const table = document.getElementById('rating2027TableElement');
+    const isExpanded = table ? table.classList.contains('expanded') : false;
+    const hideExtraColumns = mobile && !isExpanded;
+
     tbody.innerHTML = '';
 
-    filteredData.forEach((item, index) => {
-        const realPosition = index + 1;
-        const isTop25 = realPosition <= 25;
-        let rowClass = isTop25 ? 'rating-highlight' : '';
+    filteredData.forEach((item) => {
+        const realPosition = processedData.findIndex(p => p.name === item.name) + 1;
+        
+        let rowClass = '';
+        const isHighlight = realPosition <= 25;
+        if (isHighlight) rowClass = 'rating-highlight';
 
         const isSearchMatch = currentSearchTerm !== '' && item.name.toLowerCase().includes(currentSearchTerm);
         if (isSearchMatch) rowClass += ' search-highlight';
+
+        const change = changes.get(item.name);
+        let changeHtml = '';
+        if (change) {
+            if (change.type === 'new') changeHtml = '<div class="position-change position-new">NEW</div>';
+            else if (change.type === 'up') changeHtml = `<div class="position-change position-up"><span class="change-arrow">▲</span>${change.change}</div>`;
+            else if (change.type === 'down') changeHtml = `<div class="position-change position-down"><span class="change-arrow">▼</span>${change.change}</div>`;
+            else changeHtml = '<div class="position-change position-same"><span class="change-arrow">→</span>0</div>';
+        }
 
         const row = tbody.insertRow();
         row.className = rowClass;
 
         row.insertCell(0).innerHTML = realPosition;
         row.insertCell(1).innerHTML = item.name;
-        row.insertCell(2).innerHTML = item.rating;
+        row.insertCell(2).innerHTML = changeHtml;
+        row.insertCell(3).innerHTML = item.prev;
+        row.insertCell(4).innerHTML = item.visits;
+        row.insertCell(5).innerHTML = item.add > 0 ? `+${item.add}` : (item.add === 0 ? '+0' : item.add);
+        row.insertCell(6).innerHTML = item.currentRating;
+        row.insertCell(7).innerHTML = '0';
+        
+        const totalCell = row.insertCell(8);
+        totalCell.innerHTML = item.total;
+
+        if (hideExtraColumns) {
+            for (let i = 2; i <= 7; i++) if (row.cells[i]) row.cells[i].style.display = 'none';
+        }
     });
+
+    const thead = document.querySelector('#rating2027TableElement thead');
+    if (thead && hideExtraColumns) {
+        const headers = thead.querySelectorAll('th');
+        for (let i = 2; i <= 7; i++) if (headers[i]) headers[i].style.display = 'none';
+    } else if (thead) {
+        const headers = thead.querySelectorAll('th');
+        for (let i = 2; i <= 7; i++) if (headers[i]) headers[i].style.display = '';
+    }
 
     document.getElementById('totalPlayers').textContent = filteredData.length;
     document.getElementById('averageStack').textContent = '0';
 }
 
-function fillDay1Table() {
-    const tbody = document.getElementById('day1Table');
+function fillDayTable(dayNumber, data, tableId) {
+    const tbody = document.getElementById(tableId);
     if (!tbody) return;
 
-    const sortedData = [...day1Data].sort((a, b) => b.win - a.win);
+    const sortedData = [...data].sort((a, b) => b.win - a.win);
     const filteredData = currentSearchTerm === ''
         ? sortedData
         : sortedData.filter(p => p.name.toLowerCase().includes(currentSearchTerm));
@@ -604,7 +701,7 @@ function fillDay1Table() {
     }
 
     const mobile = isMobile();
-    const table = document.getElementById('day1TableElement');
+    const table = document.getElementById(tableId + 'Element');
     const isExpanded = table ? table.classList.contains('expanded') : false;
     const hideExtraColumns = mobile && !isExpanded;
 
@@ -630,7 +727,7 @@ function fillDay1Table() {
         }
     });
 
-    const thead = document.querySelector('#day1TableElement thead');
+    const thead = document.querySelector('#' + tableId + 'Element thead');
     if (thead && hideExtraColumns) {
         const headers = thead.querySelectorAll('th');
         for (let i = 2; i <= 4; i++) if (headers[i]) headers[i].style.display = 'none';
@@ -640,10 +737,15 @@ function fillDay1Table() {
     }
 
     document.getElementById('totalPlayers').textContent = filteredData.length;
-    const totalSum = day1Data.reduce((sum, p) => sum + p.win, 0);
-    const avgStack = Math.round(totalSum / day1Data.length);
+    const totalSum = data.reduce((sum, p) => sum + p.win, 0);
+    const avgStack = Math.round(totalSum / data.length);
     document.getElementById('averageStack').textContent = formatNumber(avgStack);
 }
+
+function fillDay1Table() { fillDayTable(1, day1Data, 'day1Table'); }
+function fillDay2Table() { fillDayTable(2, day2Data, 'day2Table'); }
+function fillDay3Table() { fillDayTable(3, day3Data, 'day3Table'); }
+function fillDay4Table() { fillDayTable(4, day4Data, 'day4Table'); }
 
 function fillResultsTable() {
     const tbody = document.getElementById('resultsTable');
@@ -651,22 +753,42 @@ function fillResultsTable() {
 
     const nameSet = new Set();
     day1Data.forEach(p => nameSet.add(p.name));
+    day2Data.forEach(p => nameSet.add(p.name));
 
     const results = [];
     nameSet.forEach(name => {
         const d1 = day1Data.find(p => p.name === name);
+        const d2 = day2Data.find(p => p.name === name);
         const day1Win = d1 ? d1.win : 0;
+        const day2Win = d2 ? d2.win : 0;
         results.push({
             name: name,
             day1: day1Win,
-            day2: 0,
+            day2: day2Win,
             day3: 0,
             day4: 0,
-            total: day1Win
+            total: day1Win + day2Win
         });
     });
 
     results.sort((a, b) => b.total - a.total);
+
+    // Считаем разницу позиций между 1 днём и 1+2 днём
+    const afterDay1 = [...day1Data].sort((a, b) => b.win - a.win).map((p, idx) => ({ name: p.name, position: idx + 1 }));
+    const changes = new Map();
+    
+    results.forEach((player, newIdx) => {
+        const oldPlayer = afterDay1.find(p => p.name === player.name);
+        if (!oldPlayer) {
+            changes.set(player.name, { type: 'new', change: 0 });
+        } else {
+            const oldIdx = oldPlayer.position - 1;
+            const diff = oldIdx - newIdx;
+            if (diff > 0) changes.set(player.name, { type: 'up', change: diff });
+            else if (diff < 0) changes.set(player.name, { type: 'down', change: Math.abs(diff) });
+            else changes.set(player.name, { type: 'same', change: 0 });
+        }
+    });
 
     const filteredData = currentSearchTerm === ''
         ? results
@@ -689,9 +811,17 @@ function fillResultsTable() {
 
     filteredData.forEach((item) => {
         const realPosition = results.findIndex(r => r.name === item.name) + 1;
+        const change = changes.get(item.name);
         
-        // Всем ставим NEW, так как это первая игра
-        let changeHtml = '<div class="position-change position-new">NEW</div>';
+        let changeHtml = '';
+        if (change) {
+            if (change.type === 'new') changeHtml = '<div class="position-change position-new">NEW</div>';
+            else if (change.type === 'up') changeHtml = `<div class="position-change position-up"><span class="change-arrow">▲</span>${change.change}</div>`;
+            else if (change.type === 'down') changeHtml = `<div class="position-change position-down"><span class="change-arrow">▼</span>${change.change}</div>`;
+            else changeHtml = '<div class="position-change position-same"><span class="change-arrow">→</span>0</div>';
+        } else {
+            changeHtml = '<div class="position-change position-same"><span class="change-arrow">→</span>0</div>';
+        }
 
         const row = tbody.insertRow();
 
@@ -793,6 +923,7 @@ function performSearch() {
     else if (activeTab.id === 'rating2026') fillRating2026Table();
     else if (activeTab.id === 'rating2027') fillRating2027Table();
     else if (activeTab.id === 'day1') fillDay1Table();
+    else if (activeTab.id === 'day2') fillDay2Table();
     else if (activeTab.id === 'results') fillResultsTable();
     else if (activeTab.id === 'hunting') fillHuntingTable();
     else fillEmptyTab();
@@ -807,6 +938,7 @@ function setupAutocomplete() {
         ...rating2026Data.map(p => p.name),
         ...rating2027Data.map(p => p.name),
         ...day1Data.map(p => p.name),
+        ...day2Data.map(p => p.name),
         ...huntingData.map(p => p.name)
     ])].sort();
 
@@ -881,7 +1013,7 @@ function showTab(tabName) {
     document.getElementById('searchResults').style.display = 'none';
     
     const expandBtn = document.querySelector('.expand-button');
-    if (tabName === 'rating2026' || tabName === 'sandysResults' || tabName === 'day1' || tabName === 'results') {
+    if (tabName === 'rating2026' || tabName === 'sandysResults' || tabName === 'day1' || tabName === 'day2' || tabName === 'results' || tabName === 'rating2027') {
         expandBtn.style.display = 'block';
     } else {
         expandBtn.style.display = 'none';
@@ -893,6 +1025,7 @@ function showTab(tabName) {
     else if (tabName === 'rating2026') fillRating2026Table();
     else if (tabName === 'rating2027') fillRating2027Table();
     else if (tabName === 'day1') fillDay1Table();
+    else if (tabName === 'day2') fillDay2Table();
     else if (tabName === 'results') fillResultsTable();
     else if (tabName === 'hunting') fillHuntingTable();
     else fillEmptyTab();
@@ -912,8 +1045,10 @@ function toggleTableExpand() {
     button.textContent = table.classList.contains('expanded') ? 'Свернуть таблицу' : 'Развернуть таблицу';
 
     if (activeTab.id === 'rating2026') fillRating2026Table();
+    else if (activeTab.id === 'rating2027') fillRating2027Table();
     else if (activeTab.id === 'sandysResults') fillSandysResultsTable();
     else if (activeTab.id === 'day1') fillDay1Table();
+    else if (activeTab.id === 'day2') fillDay2Table();
     else if (activeTab.id === 'results') fillResultsTable();
 }
 
@@ -929,8 +1064,8 @@ document.addEventListener('DOMContentLoaded', () => {
     setupAutocomplete();
     startCountdown();
     
-    // Стартовая вкладка - 1 день
-    showTab('day1');
+    // Стартовая вкладка - 2 день
+    showTab('day2');
 
     document.getElementById('clearSearch').addEventListener('click', () => {
         document.getElementById('searchInput').value = '';
@@ -943,8 +1078,10 @@ document.addEventListener('DOMContentLoaded', () => {
         const activeTab = document.querySelector('.tab-content.active');
         if (activeTab) {
             if (activeTab.id === 'rating2026') fillRating2026Table();
+            else if (activeTab.id === 'rating2027') fillRating2027Table();
             else if (activeTab.id === 'sandysResults') fillSandysResultsTable();
             else if (activeTab.id === 'day1') fillDay1Table();
+            else if (activeTab.id === 'day2') fillDay2Table();
             else if (activeTab.id === 'results') fillResultsTable();
         }
     });

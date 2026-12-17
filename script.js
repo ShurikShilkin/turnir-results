@@ -417,6 +417,34 @@ const huntingData = [
     { name: "Данила йель", value: 400 }
 ];
 
+// Данные для вкладки "Блайнды и анте на ФФ26"
+const blindsFF26Data = [
+    { start: "17-00", end: "17-25", mb: 5, bb: 10, ante: 10 },
+    { start: "17-25", end: "17-50", mb: 10, bb: 20, ante: 20 },
+    { start: "18-00", end: "18-15", mb: 15, bb: 30, ante: 30 },
+    { start: "18-15", end: "18-30", mb: 20, bb: 40, ante: 40 },
+    { start: "18-30", end: "18-50", mb: 30, bb: 60, ante: 60 },
+    { start: "19-00", end: "19-15", mb: 40, bb: 80, ante: 80 },
+    { start: "19-15", end: "19-30", mb: 50, bb: 100, ante: 100 },
+    { start: "19-30", end: "19-50", mb: 75, bb: 150, ante: 150 },
+    { start: "20-00", end: "20-15", mb: 100, bb: 200, ante: 200 },
+    { start: "20-15", end: "20-30", mb: 125, bb: 250, ante: 250 },
+    { start: "20-30", end: "20-50", mb: 150, bb: 300, ante: 300 },
+    { start: "21-00", end: "21-15", mb: 175, bb: 350, ante: 350 },
+    { start: "21-15", end: "21-30", mb: 200, bb: 400, ante: 400 },
+    { start: "21-30", end: "21-50", mb: 250, bb: 500, ante: 500 },
+    { start: "22-00", end: "22-15", mb: 300, bb: 600, ante: 600 },
+    { start: "22-15", end: "22-30", mb: 400, bb: 800, ante: 800 },
+    { start: "22-30", end: "22-50", mb: 500, bb: 1000, ante: 1000 },
+    { start: "23-00", end: "23-15", mb: 600, bb: 1200, ante: 1200 },
+    { start: "23-15", end: "23-30", mb: 800, bb: 1600, ante: 1600 },
+    { start: "23-30", end: "23-45", mb: 1000, bb: 2000, ante: 2000 },
+    { start: "23-45", end: "0-00", mb: 1200, bb: 2400, ante: 2400 },
+    { start: "0-00", end: "0-10", mb: 1500, bb: 3000, ante: 3000 },
+    { start: "0-10", end: "0-20", mb: 1900, bb: 3800, ante: 3800 },
+    { start: "0-20", end: "0-30", mb: 2500, bb: 5000, ante: 5000 }
+];
+
 // ========== ГЛОБАЛЬНЫЕ ПЕРЕМЕННЫЕ ==========
 let currentSearchTerm = '';
 
@@ -552,7 +580,7 @@ function fillRating2026Table() {
 
     filteredData.forEach((item, index) => {
         const realPosition = index + 1;
-        const isHighlight = realPosition <= 20 || realPosition === 20;
+        const isHighlight = realPosition <= 20 || realPosition === 21;
         let rowClass = isHighlight ? 'rating-highlight' : '';
 
         const isSearchMatch = currentSearchTerm !== '' && item.name.toLowerCase().includes(currentSearchTerm);
@@ -579,14 +607,12 @@ function fillRating2027Table() {
     const tbody = document.getElementById('rating2027Table');
     if (!tbody) return;
 
-    // Считаем рейтинг и итог для каждого
     const processedData = rating2027Data.map(item => {
         const currentRating = item.prev + item.add;
         const total = currentRating + 0;
         return { ...item, currentRating, total };
     }).sort((a, b) => b.total - a.total);
 
-    // Считаем разницу позиций (только для тех, у кого prev > 0)
     const oldSorted = [...rating2027Data].filter(p => p.prev > 0).sort((a, b) => b.prev - a.prev).map((p, idx) => ({ name: p.name, position: idx + 1 }));
     const changes = new Map();
     
@@ -601,7 +627,6 @@ function fillRating2027Table() {
             changes.set(player.name, { type: 'new', change: 0 });
         } else {
             const oldIdx = oldPlayer.position - 1;
-            // Ищем позицию в новом списке только среди тех, у кого был рейтинг
             const newSortedWithPrev = processedData.filter(p => p.prev > 0);
             const newIdxWithPrev = newSortedWithPrev.findIndex(p => p.name === player.name);
             
@@ -773,7 +798,6 @@ function fillResultsTable() {
 
     results.sort((a, b) => b.total - a.total);
 
-    // Считаем разницу позиций между 1 днём и 1+2 днём
     const afterDay1 = [...day1Data].sort((a, b) => b.win - a.win).map((p, idx) => ({ name: p.name, position: idx + 1 }));
     const changes = new Map();
     
@@ -908,6 +932,25 @@ function fillHuntingTable() {
     document.getElementById('totalPlayers').textContent = filteredData.length;
 }
 
+function fillBlindsFF26Table() {
+    const tbody = document.getElementById('blindsFF26Table');
+    if (!tbody) return;
+
+    tbody.innerHTML = '';
+
+    blindsFF26Data.forEach((item) => {
+        const row = tbody.insertRow();
+        row.insertCell(0).innerHTML = item.start;
+        row.insertCell(1).innerHTML = item.end;
+        row.insertCell(2).innerHTML = item.mb;
+        row.insertCell(3).innerHTML = item.bb;
+        row.insertCell(4).innerHTML = item.ante;
+    });
+
+    document.getElementById('totalPlayers').textContent = blindsFF26Data.length;
+    document.getElementById('averageStack').textContent = '0';
+}
+
 function fillEmptyTab() {
     document.getElementById('totalPlayers').textContent = 0;
     document.getElementById('averageStack').textContent = '0';
@@ -926,6 +969,7 @@ function performSearch() {
     else if (activeTab.id === 'day2') fillDay2Table();
     else if (activeTab.id === 'results') fillResultsTable();
     else if (activeTab.id === 'hunting') fillHuntingTable();
+    else if (activeTab.id === 'blindsFF26') fillBlindsFF26Table();
     else fillEmptyTab();
 }
 
@@ -1004,7 +1048,8 @@ function showTab(tabName) {
         'day3': '3 День 17.12.2026',
         'day4': '4 День 24.12.2026',
         'results': 'Результаты',
-        'hunting': 'Охота за головами'
+        'hunting': 'Охота за головами',
+        'blindsFF26': 'Блайнды и анте на ФФ26'
     };
     document.getElementById('currentPhase').textContent = phases[tabName] || 'Межсезонка';
 
@@ -1028,6 +1073,7 @@ function showTab(tabName) {
     else if (tabName === 'day2') fillDay2Table();
     else if (tabName === 'results') fillResultsTable();
     else if (tabName === 'hunting') fillHuntingTable();
+    else if (tabName === 'blindsFF26') fillBlindsFF26Table();
     else fillEmptyTab();
 }
 

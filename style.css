@@ -58,8 +58,8 @@ header h1 {
     font-weight: bold;
     cursor: pointer;
     transition: all 0.3s ease;
-    max-width: 340px;
-    min-width: 200px;
+    max-width: 380px;
+    min-width: 220px;
 }
 
 .rating-tab-button {
@@ -89,75 +89,6 @@ header h1 {
     font-weight: bold;
     color: #FFD700;
     text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
-}
-
-/* ===== ТАЙМЕР ===== */
-.countdown-container {
-    text-align: center;
-    background: rgba(255, 255, 255, 0.1);
-    padding: 20px;
-    border-radius: 15px;
-    margin: 20px auto;
-    max-width: 700px;
-    backdrop-filter: blur(10px);
-    border: 1px solid rgba(255, 215, 0, 0.3);
-}
-
-.countdown-title {
-    font-size: 1.3em;
-    color: #FFD700;
-    margin-bottom: 15px;
-    font-weight: bold;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-}
-
-.countdown-timer {
-    display: flex;
-    justify-content: center;
-    gap: 25px;
-}
-
-.countdown-item {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    background: rgba(0, 0, 0, 0.4);
-    padding: 12px 20px;
-    border-radius: 12px;
-    min-width: 85px;
-    border: 1px solid rgba(255, 255, 255, 0.2);
-}
-
-.countdown-item span:first-child {
-    font-size: 2.2em;
-    font-weight: bold;
-    color: #4CAF50;
-    line-height: 1;
-}
-
-.countdown-label {
-    font-size: 0.75em;
-    opacity: 0.8;
-    text-transform: uppercase;
-    margin-top: 8px;
-    letter-spacing: 1px;
-}
-
-@media (max-width: 768px) {
-    .countdown-timer {
-        gap: 10px;
-    }
-    .countdown-item {
-        padding: 8px 12px;
-        min-width: 65px;
-    }
-    .countdown-item span:first-child {
-        font-size: 1.6em;
-    }
-    .countdown-label {
-        font-size: 0.65em;
-    }
 }
 
 .tabs {
@@ -404,86 +335,23 @@ header h1 {
     font-weight: bold;
 }
 
-/* МОБИЛЬНЫЕ ПРАВИЛА */
 @media (max-width: 768px) {
-    body {
-        padding: 10px;
-    }
-    
-    .header-top {
-        flex-direction: column;
-        align-items: center;
-    }
-    
-    header h1 {
-        font-size: 1.5em;
-        order: -1;
-        margin-bottom: 10px;
-    }
-    
-    .previous-tournament-button,
-    .rating-tab-button {
-        width: 100%;
-        max-width: 340px;
-    }
-
-    .header-right-buttons {
-        width: 100%;
-        align-items: center;
-    }
-    
-    .stats {
-        grid-template-columns: 1fr;
-        gap: 10px;
-    }
-    
-    .stat-item {
-        padding: 15px;
-    }
-    
-    .stat-number {
-        font-size: 1.8em;
-    }
-    
-    .tabs {
-        flex-direction: row;
-        flex-wrap: wrap;
-        align-items: center;
-    }
-    
-    .tab-button {
-        min-width: 120px;
-        font-size: 0.8em;
-        padding: 8px 10px;
-    }
-    
-    .tournament-table td,
-    .tournament-table th {
-        padding: 10px 5px;
-        font-size: 0.9em;
-    }
+    body { padding: 10px; }
+    .header-top { flex-direction: column; align-items: center; }
+    header h1 { font-size: 1.5em; order: -1; margin-bottom: 10px; }
+    .previous-tournament-button, .rating-tab-button { width: 100%; max-width: 340px; }
+    .header-right-buttons { width: 100%; align-items: center; }
+    .stats { grid-template-columns: 1fr; gap: 10px; }
+    .stat-item { padding: 15px; }
+    .stat-number { font-size: 1.8em; }
+    .tabs { flex-direction: row; flex-wrap: wrap; align-items: center; }
+    .tab-button { min-width: 120px; font-size: 0.8em; padding: 8px 10px; }
+    .tournament-table td, .tournament-table th { padding: 10px 5px; font-size: 0.9em; }
 }
 
-/* Десктоп */
-@media (min-width: 769px) {
-    .mobile-hide {
-        display: table-cell;
-    }
-}
-
-/* Скрытие колонок на мобиле по умолчанию */
-@media (max-width: 768px) {
-    .tournament-table th.mobile-hide,
-    .tournament-table td.mobile-hide {
-        display: none;
-    }
-}
-
-/* При развернутой таблице показываем все колонки */
-.tournament-table.expanded th.mobile-hide,
-.tournament-table.expanded td.mobile-hide {
-    display: table-cell;
-}
+@media (min-width: 769px) { .mobile-hide { display: table-cell; } }
+@media (max-width: 768px) { .tournament-table th.mobile-hide, .tournament-table td.mobile-hide { display: none; } }
+.tournament-table.expanded th.mobile-hide, .tournament-table.expanded td.mobile-hide { display: table-cell; }
 
 .position-change {
     display: inline-flex;
@@ -502,20 +370,9 @@ header h1 {
 .position-same { background: #ff9800; }
 .position-new { background: #2196F3; }
 
-.rating-positive {
-    color: #2E7D32;
-    font-weight: bold;
-}
-
-.rating-negative {
-    color: #C62828;
-    font-weight: bold;
-}
-
-.rating-number {
-    font-weight: bold;
-    color: #2c3e50;
-}
+.rating-positive { color: #2E7D32; font-weight: bold; }
+.rating-negative { color: #C62828; font-weight: bold; }
+.rating-number { font-weight: bold; color: #2c3e50; }
 
 .special-tab-content {
     text-align: center;
@@ -525,25 +382,15 @@ header h1 {
     margin-top: 20px;
 }
 
-.special-tab-content h2 {
-    font-size: 2.5em;
-    color: #FFD700;
-}
+.special-tab-content h2 { font-size: 2.5em; color: #FFD700; }
+.special-date { font-size: 1.3em; color: #4CAF50; margin-bottom: 30px; }
 
-.special-date {
-    font-size: 1.3em;
-    color: #4CAF50;
-    margin-bottom: 30px;
-}
-
-/* Стили для финальных результатов */
 .final-gold { background: linear-gradient(90deg, #fff9c4, #fff176) !important; }
 .final-silver { background: linear-gradient(90deg, #e0e0e0, #bdbdbd) !important; }
 .final-bronze { background: linear-gradient(90deg, #ffe0b2, #ffcc80) !important; }
 .final-finalist { background: linear-gradient(90deg, #c8e6c9, #a5d6a7) !important; }
 .final-participant { background: linear-gradient(90deg, #ffcdd2, #ef9a9a) !important; }
 
-/* Стили для пустых вкладок (заглушек) */
 .empty-tab-message {
     text-align: center;
     background: rgba(255,255,255,0.1);
@@ -552,19 +399,7 @@ header h1 {
     margin-top: 20px;
 }
 
-.empty-tab-message h2 {
-    font-size: 2.5em;
-    color: #FFD700;
-    margin-bottom: 20px;
-}
+.empty-tab-message h2 { font-size: 2.5em; color: #FFD700; margin-bottom: 20px; }
+.empty-tab-message p { font-size: 1.3em; color: #4CAF50; }
 
-.empty-tab-message p {
-    font-size: 1.3em;
-    color: #4CAF50;
-}
-
-.col-total {
-    font-weight: bold;
-    background: #4CAF50;
-    color: white;
-}
+.col-total { font-weight: bold; background: #4CAF50; color: white; }

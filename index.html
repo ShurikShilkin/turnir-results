@@ -10,7 +10,7 @@
     <div class="container">
         <header>
             <div class="header-top">
-                <button class="previous-tournament-button" onclick="showTab('sandysResults')">Результаты турнира Сэнди Данлоп 3-9</button>
+                <button class="previous-tournament-button" onclick="showTab('sandysResults')">Результаты ФИНАЛА ФИНАЛИСТОВ 2026</button>
                 <h1>Межсезонка</h1>
                 <div class="header-right-buttons">
                     <button class="rating-tab-button" onclick="showTab('rating2026')">Рейтинг 2026</button>
@@ -18,19 +18,9 @@
                 </div>
             </div>
             <div class="tournament-info">
-                <div class="tournament-phase" id="currentPhase">Рейтинг 2026</div>
+                <div class="tournament-phase" id="currentPhase">Результаты ФИНАЛА ФИНАЛИСТОВ 2026</div>
             </div>
         </header>
-
-        <div class="countdown-container">
-            <div class="countdown-title">До ФИНАЛА ФИНАЛИСТОВ 2026 осталось:</div>
-            <div class="countdown-timer" id="countdown">
-                <div class="countdown-item"><span id="days">00</span><span class="countdown-label">ДНЕЙ</span></div>
-                <div class="countdown-item"><span id="hours">00</span><span class="countdown-label">ЧАСОВ</span></div>
-                <div class="countdown-item"><span id="minutes">00</span><span class="countdown-label">МИНУТ</span></div>
-                <div class="countdown-item"><span id="seconds">00</span><span class="countdown-label">СЕКУНД</span></div>
-            </div>
-        </div>
 
         <div class="tabs" id="mainTabs">
             <button class="tab-button" onclick="showTab('day1')">1 день - 03.12.2026</button>
@@ -39,7 +29,6 @@
             <button class="tab-button" onclick="showTab('day4')">4 день - 24.12.2026</button>
             <button class="tab-button" onclick="showTab('results')">Результаты</button>
             <button class="tab-button" onclick="showTab('hunting')">Охота за головами</button>
-            <button class="tab-button" onclick="showTab('blindsFF26')">Блайнды и анте на ФФ26</button>
         </div>
 
         <div class="stats" id="mainStats">
@@ -51,15 +40,11 @@
                 <div class="stat-dates">
                     <div class="date-item">
                         <div class="date-label">Следующая игра</div>
-                        <div class="date-value">19.12.2026</div>
+                        <div class="date-value">24.12.2026</div>
                     </div>
                     <div class="date-item">
                         <div class="date-label">Следующий финал</div>
-                        <div class="date-value">19.12.2026</div>
-                    </div>
-                    <div class="date-item">
-                        <div class="date-label">Финал Финалистов</div>
-                        <div class="date-value">19.12.2026</div>
+                        <div class="date-value">02.01.2027</div>
                     </div>
                 </div>
             </div>
@@ -82,10 +67,10 @@
 
         <button class="expand-button" onclick="toggleTableExpand()">Развернуть таблицу</button>
 
-        <!-- Архив Сэнди Данлоп -->
-        <div id="sandysResults" class="tab-content">
+        <!-- Архив ФИНАЛ ФИНАЛИСТОВ 2026 -->
+        <div id="sandysResults" class="tab-content active">
             <div class="special-tab-content">
-                <h2>🏆 Результаты турнира Сэнди Данлоп 3-9 🏆</h2>
+                <h2>🏆 Результаты ФИНАЛА ФИНАЛИСТОВ 2026 🏆</h2>
                 <div class="special-date">Финальное распределение мест</div>
                 <table class="tournament-table" id="sandysResultsTableElement">
                     <thead>
@@ -97,7 +82,7 @@
         </div>
 
         <!-- Рейтинг 2026 -->
-        <div id="rating2026" class="tab-content active">
+        <div id="rating2026" class="tab-content">
             <div class="rating-header"><h2>Рейтинг 2026 года</h2></div>
             <table class="tournament-table" id="rating2026TableElement">
                 <thead>
@@ -236,26 +221,6 @@
                         <tr><th class="col-num">№</th><th class="col-name">Имя</th><th class="col-value">Цена</th></tr>
                     </thead>
                     <tbody id="huntingTable"></tbody>
-                </table>
-            </div>
-        </div>
-
-        <!-- Блайнды и анте на ФФ26 -->
-        <div id="blindsFF26" class="tab-content">
-            <div class="special-tab-content">
-                <h2>🎰 Блайнды и анте на ФФ26 🎰</h2>
-                <div class="special-date">Структура турнира</div>
-                <table class="tournament-table" id="blindsFF26TableElement">
-                    <thead>
-                        <tr>
-                            <th>Время начала</th>
-                            <th>Время конца</th>
-                            <th>МБ</th>
-                            <th>ББ</th>
-                            <th>Анте</th>
-                        </tr>
-                    </thead>
-                    <tbody id="blindsFF26Table"></tbody>
                 </table>
             </div>
         </div>

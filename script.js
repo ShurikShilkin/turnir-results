@@ -288,55 +288,62 @@ const rating2026Data = [
 
 // Итоговые данные рейтинга 2027 (посещения УЖЕ с учётом добавок)
 const rating2027Data = [
-    { name: "Шурик Шилкин", prev: 194, visits: 3, add: 65 },
-    { name: "Саша Ворчун", prev: 146, visits: 2, add: 0 },
+    { name: "Леон", prev: 268, visits: 4, add: 98 },
+    { name: "Шурик Шилкин", prev: 259, visits: 4, add: 85 },
+    { name: "Саша Ворчун", prev: 146, visits: 3, add: 19 },
+    { name: "Денис Дон", prev: 143, visits: 4, add: 15 },
     { name: "Костя Львов", prev: 136, visits: 2, add: 0 },
+    { name: "Немощь", prev: 129, visits: 4, add: 28 },
     { name: "Оля М", prev: 122, visits: 1, add: 0 },
-    { name: "Леон", prev: 121, visits: 3, add: 147 },
+    { name: "Аня Жук", prev: 117, visits: 4, add: 14 },
     { name: "Зеньята", prev: 97, visits: 2, add: 0 },
-    { name: "Немощь", prev: 79, visits: 3, add: 50 },
-    { name: "Асе", prev: 78, visits: 3, add: 14 },
-    { name: "Аня Жук", prev: 73, visits: 3, add: 44 },
-    { name: "Надя Котик", prev: 73, visits: 3, add: 14 },
-    { name: "Вадим Святослав", prev: 69, visits: 3, add: 15 },
-    { name: "Денис Дон", prev: 64, visits: 3, add: 79 },
-    { name: "Семён Ануфриев", prev: 59, visits: 2, add: 0 },
-    { name: "Lord", prev: 56, visits: 2, add: 0 },
-    { name: "Матвей Пригожий", prev: 55, visits: 1, add: 0 },
-    { name: "Егор АА 11", prev: 53, visits: 3, add: 15 },
-    { name: "Артём SUB", prev: 48, visits: 3, add: 17 },
+    { name: "Асе", prev: 92, visits: 4, add: 13 },
+    { name: "Надя Котик", prev: 87, visits: 4, add: 30 },
+    { name: "Вадим Святослав", prev: 84, visits: 4, add: 25 },
+    { name: "Стас ISK", prev: 73, visits: 2, add: 22 },
+    { name: "Полина Матыцына", prev: 72, visits: 3, add: 76 },
+    { name: "Егор АА 11", prev: 68, visits: 4, add: 23 },
+    { name: "Артём SUB", prev: 65, visits: 4, add: 12 },
+    { name: "Ксюша Нов", prev: 60, visits: 1, add: 0 },
+    { name: "Семён Ануфриев", prev: 59, visits: 3, add: 17 },
+    { name: "Юля Зейн", prev: 56, visits: 2, add: 51 },
+    { name: "Lord", prev: 56, visits: 3, add: 129 },
+    { name: "Матвей Пригожий", prev: 55, visits: 2, add: 28 },
+    { name: "Федя Наз", prev: 53, visits: 3, add: 0 },
     { name: "Том", prev: 48, visits: 1, add: 0 },
+    { name: "Кирилл Лед", prev: 46, visits: 2, add: 49 },
+    { name: "Михаил Козадой", prev: 42, visits: 1, add: 0 },
+    { name: "Даша Хромова", prev: 41, visits: 2, add: 49 },
+    { name: "Никита Зейн", prev: 40, visits: 2, add: 36 },
     { name: "Леша К", prev: 40, visits: 1, add: 0 },
+    { name: "Роман Лод", prev: 38, visits: 2, add: 41 },
     { name: "Алекса", prev: 38, visits: 1, add: 0 },
     { name: "Лев КК", prev: 34, visits: 1, add: 0 },
-    { name: "Федя Наз", prev: 32, visits: 3, add: 21 },
     { name: "Николай Бурундук", prev: 32, visits: 1, add: 0 },
     { name: "Данила йель", prev: 31, visits: 2, add: 0 },
     { name: "Давид Мур", prev: 29, visits: 1, add: 0 },
+    { name: "Вова Баж", prev: 27, visits: 2, add: 17 },
     { name: "Толя П", prev: 26, visits: 1, add: 0 },
     { name: "Мгер", prev: 25, visits: 1, add: 0 },
     { name: "Тата", prev: 25, visits: 1, add: 0 },
-    { name: "Евген", prev: 24, visits: 1, add: 0 },
+    { name: "Петя Пётр", prev: 24, visits: 2, add: 24 },
     { name: "Антон Жму", prev: 24, visits: 1, add: 0 },
+    { name: "Евген", prev: 24, visits: 1, add: 0 },
     { name: "Роман Егоров", prev: 24, visits: 1, add: 0 },
     { name: "Марьям С", prev: 23, visits: 1, add: 0 },
-    { name: "Полина Матыцына", prev: 23, visits: 2, add: 49 },
+    { name: "Ирина Ага", prev: 20, visits: 2, add: 120 },
     { name: "Серёжа П", prev: 20, visits: 1, add: 0 },
     { name: "муся", prev: 19, visits: 1, add: 0 },
     { name: "Илья Теклис", prev: 18, visits: 1, add: 0 },
+    { name: "Мария Павлова", prev: 16, visits: 2, add: 26 },
     { name: "Саша Аист", prev: 15, visits: 1, add: 0 },
-    { name: "Ксюша Нов", prev: 0, visits: 1, add: 60 },
-    { name: "Вова Баж", prev: 0, visits: 1, add: 27 },
-    { name: "Даша Хромова", prev: 0, visits: 1, add: 41 },
-    { name: "Ирина Ага", prev: 0, visits: 1, add: 20 },
-    { name: "Кирилл Лед", prev: 0, visits: 1, add: 46 },
-    { name: "Мария Павлова", prev: 0, visits: 1, add: 16 },
-    { name: "Михаил Козадой", prev: 0, visits: 1, add: 42 },
-    { name: "Никита Зейн", prev: 0, visits: 1, add: 40 },
-    { name: "Петя Пётр", prev: 0, visits: 1, add: 24 },
-    { name: "Роман Лод", prev: 0, visits: 1, add: 38 },
-    { name: "Стас ISK", prev: 0, visits: 1, add: 73 },
-    { name: "Юля Зейн", prev: 0, visits: 1, add: 56 }
+    { name: "Федор К", prev: 0, visits: 2, add: 57 },
+    { name: "Михаил Наб", prev: 0, visits: 2, add: 31 },
+    { name: "Неопознанный утконос", prev: 0, visits: 2, add: 35 },
+    { name: "Соня Новикова", prev: 0, visits: 2, add: 15 },
+    { name: "Соня Серж", prev: 0, visits: 2, add: 27 },
+    { name: "Евгений Ц", prev: 0, visits: 2, add: 21 },
+    { name: "Илья Д", prev: 0, visits: 2, add: 41 }
 ];
 
 const day1Data = [
@@ -426,33 +433,39 @@ const day3Data = [
     { name: "Надя Котик", entry: 1100, extra: 6000, exit: 400, win: -6700 }
 ];
 
-const day4Data = [];
-
-const huntingData = [
-    { name: "Леон", value: 1500 },
-    { name: "Шурик Шилкин", value: 1400 },
-    { name: "Саша Ворчун", value: 1300 },
-    { name: "Денис Дон", value: 1200 },
-    { name: "Костя Львов", value: 1100 },
-    { name: "Немощь", value: 1000 },
-    { name: "Оля М", value: 800 },
-    { name: "Аня Жук", value: 800 },
-    { name: "Зеньята", value: 800 },
-    { name: "Асе", value: 800 },
-    { name: "Надя Котик", value: 600 },
-    { name: "Вадим Святослав", value: 600 },
-    { name: "Стас ISK", value: 600 },
-    { name: "Полина Матыцына", value: 600 },
-    { name: "Егор АА 11", value: 600 },
-    { name: "Артём SUB", value: 400 },
-    { name: "Ксюша Нов", value: 400 },
-    { name: "Семён Ануфриев", value: 400 },
-    { name: "Юля Зейн", value: 400 },
-    { name: "Lord", value: 400 },
-    { name: "Матвей Пригожий", value: 400 },
-    { name: "Федя Наз", value: 400 },
-    { name: "Том", value: 400 },
-    { name: "Кирилл Лед", value: 400 }
+const day4Data = [
+    { name: "Lord", entry: 1100, extra: 1000, exit: 33865, win: 31765 },
+    { name: "Ирина Ага", entry: 1100, extra: 0, exit: 10065, win: 8965 },
+    { name: "Леон", entry: 1100, extra: 0, exit: 9320, win: 8220 },
+    { name: "Шурик Шилкин", entry: 1100, extra: 0, exit: 8510, win: 7410 },
+    { name: "Полина Матыцына", entry: 1100, extra: 0, exit: 6380, win: 5280 },
+    { name: "Надя Котик", entry: 1100, extra: 7000, exit: 11645, win: 3545 },
+    { name: "Кирилл Лед", entry: 1100, extra: 1000, exit: 4395, win: 2295 },
+    { name: "Михаил Наб", entry: 1100, extra: 4000, exit: 7250, win: 2150 },
+    { name: "Федор К", entry: 1100, extra: 0, exit: 2905, win: 1805 },
+    { name: "Роман Лод", entry: 1100, extra: 1000, exit: 3720, win: 1620 },
+    { name: "Юля Зейн", entry: 1100, extra: 0, exit: 2370, win: 1270 },
+    { name: "Даша Хромова", entry: 1100, extra: 0, exit: 1705, win: 605 },
+    { name: "Никита Зейн", entry: 1100, extra: 1000, exit: 2685, win: 585 },
+    { name: "Неопознанный утконос", entry: 1100, extra: 1000, exit: 2555, win: 455 },
+    { name: "Евгений Ц", entry: 1100, extra: 5000, exit: 6410, win: 310 },
+    { name: "Соня Серж", entry: 1100, extra: 2000, exit: 3095, win: -5 },
+    { name: "Илья Д", entry: 1100, extra: 0, exit: 0, win: -1100 },
+    { name: "Мария Павлова", entry: 1100, extra: 2000, exit: 1880, win: -1220 },
+    { name: "Вадим Святослав", entry: 1100, extra: 2000, exit: 1805, win: -1295 },
+    { name: "Петя Пётр", entry: 1100, extra: 2000, exit: 1490, win: -1610 },
+    { name: "Немощь", entry: 1100, extra: 1000, exit: 360, win: -1740 },
+    { name: "Матвей Пригожий", entry: 1100, extra: 1000, exit: 0, win: -2100 },
+    { name: "Егор АА 11", entry: 1100, extra: 2000, exit: 0, win: -3100 },
+    { name: "Стас ISK", entry: 1100, extra: 2000, exit: 0, win: -3100 },
+    { name: "Асе", entry: 1100, extra: 10000, exit: 8005, win: -3095 },
+    { name: "Саша Ворчун", entry: 1100, extra: 3000, exit: 190, win: -3910 },
+    { name: "Вова Баж", entry: 1100, extra: 4000, exit: 435, win: -4665 },
+    { name: "Семён Ануфриев", entry: 1100, extra: 4000, exit: 0, win: -5100 },
+    { name: "Соня Новикова", entry: 1100, extra: 5000, exit: 660, win: -5440 },
+    { name: "Денис Дон", entry: 1100, extra: 5000, exit: 0, win: -6100 },
+    { name: "Аня Жук", entry: 1100, extra: 6000, exit: 0, win: -7100 },
+    { name: "Артём SUB", entry: 1100, extra: 9000, exit: 0, win: -10100 }
 ];
 
 // ========== ГЛОБАЛЬНЫЕ ПЕРЕМЕННЫЕ ==========
@@ -512,7 +525,7 @@ function fillRating2026Table() {
     tbody.innerHTML = '';
     filteredData.forEach((item, index) => {
         const realPosition = index + 1;
-        const isHighlight = realPosition <= 20;
+        const isHighlight = realPosition <= 25;
         let rowClass = isHighlight ? 'rating-highlight' : '';
         const isSearchMatch = currentSearchTerm !== '' && item.name.toLowerCase().includes(currentSearchTerm);
         if (isSearchMatch) rowClass += ' search-highlight';
@@ -596,7 +609,7 @@ function fillRating2027Table() {
         row.insertCell(2).innerHTML = changeHtml;
         row.insertCell(3).innerHTML = item.prev;
         row.insertCell(4).innerHTML = item.visits;
-        row.insertCell(5).innerHTML = item.add > 0 ? `+${item.add}` : (item.add === 0 ? '+0' : item.add);
+        row.insertCell(5).innerHTML = item.add > 0 ? `+${item.add}` : (item.add === 0 ? '0' : item.add);
         row.insertCell(6).innerHTML = item.currentRating;
         row.insertCell(7).innerHTML = '0';
         row.insertCell(8).innerHTML = item.total;
@@ -678,41 +691,49 @@ function fillResultsTable() {
     day1Data.forEach(p => nameSet.add(p.name));
     day2Data.forEach(p => nameSet.add(p.name));
     day3Data.forEach(p => nameSet.add(p.name));
+    day4Data.forEach(p => nameSet.add(p.name));
 
     const results = [];
     nameSet.forEach(name => {
         const d1 = day1Data.find(p => p.name === name);
         const d2 = day2Data.find(p => p.name === name);
         const d3 = day3Data.find(p => p.name === name);
+        const d4 = day4Data.find(p => p.name === name);
         const day1Win = d1 ? d1.win : 0;
         const day2Win = d2 ? d2.win : 0;
         const day3Win = d3 ? d3.win : 0;
+        const day4Win = d4 ? d4.win : 0;
         results.push({
             name: name,
             day1: day1Win,
             day2: day2Win,
             day3: day3Win,
-            day4: 0,
-            total: day1Win + day2Win + day3Win
+            day4: day4Win,
+            total: day1Win + day2Win + day3Win + day4Win
         });
     });
 
     results.sort((a, b) => b.total - a.total);
 
-    const totals12 = new Map();
-    day1Data.forEach(p => totals12.set(p.name, p.win));
+    // Сравнение позиций между 1+2+3 и 1+2+3+4
+    const totals123 = new Map();
+    day1Data.forEach(p => totals123.set(p.name, p.win));
     day2Data.forEach(p => {
-        if (totals12.has(p.name)) totals12.set(p.name, totals12.get(p.name) + p.win);
-        else totals12.set(p.name, p.win);
+        if (totals123.has(p.name)) totals123.set(p.name, totals123.get(p.name) + p.win);
+        else totals123.set(p.name, p.win);
     });
-    const afterDay2 = Array.from(totals12.entries())
+    day3Data.forEach(p => {
+        if (totals123.has(p.name)) totals123.set(p.name, totals123.get(p.name) + p.win);
+        else totals123.set(p.name, p.win);
+    });
+    const afterDay3 = Array.from(totals123.entries())
         .map(([name, total]) => ({ name, total }))
         .sort((a, b) => b.total - a.total)
         .map((p, idx) => ({ name: p.name, position: idx + 1 }));
 
     const changes = new Map();
     results.forEach((player, newIdx) => {
-        const oldPlayer = afterDay2.find(p => p.name === player.name);
+        const oldPlayer = afterDay3.find(p => p.name === player.name);
         if (!oldPlayer) { changes.set(player.name, { type: 'new', change: 0 }); }
         else {
             const oldIdx = oldPlayer.position - 1;
@@ -796,29 +817,6 @@ function fillResultsTable() {
     document.getElementById('averageStack').textContent = '0';
 }
 
-function fillHuntingTable() {
-    const tbody = document.getElementById('huntingTable');
-    if (!tbody) return;
-    const filteredData = currentSearchTerm === '' ? huntingData : huntingData.filter(p => p.name.toLowerCase().includes(currentSearchTerm));
-    const searchResults = document.getElementById('searchResults');
-    const resultsCount = document.getElementById('resultsCount');
-    if (currentSearchTerm === '') searchResults.style.display = 'none';
-    else { searchResults.style.display = 'block'; resultsCount.textContent = filteredData.length; }
-    tbody.innerHTML = '';
-    filteredData.forEach((item) => {
-        const realIndex = huntingData.findIndex(h => h.name === item.name);
-        const realPosition = realIndex + 1;
-        const isSearchMatch = currentSearchTerm !== '' && item.name.toLowerCase().includes(currentSearchTerm);
-        const rowClass = isSearchMatch ? 'search-highlight' : '';
-        const row = tbody.insertRow();
-        row.className = rowClass;
-        row.insertCell(0).innerHTML = realPosition;
-        row.insertCell(1).innerHTML = item.name;
-        row.insertCell(2).innerHTML = formatNumber(item.value);
-    });
-    document.getElementById('totalPlayers').textContent = filteredData.length;
-}
-
 function fillEmptyTab() {
     document.getElementById('totalPlayers').textContent = 0;
     document.getElementById('averageStack').textContent = '0';
@@ -835,8 +833,8 @@ function performSearch() {
     else if (activeTab.id === 'day1') fillDay1Table();
     else if (activeTab.id === 'day2') fillDay2Table();
     else if (activeTab.id === 'day3') fillDay3Table();
+    else if (activeTab.id === 'day4') fillDay4Table();
     else if (activeTab.id === 'results') fillResultsTable();
-    else if (activeTab.id === 'hunting') fillHuntingTable();
     else fillEmptyTab();
 }
 
@@ -851,7 +849,7 @@ function setupAutocomplete() {
         ...day1Data.map(p => p.name),
         ...day2Data.map(p => p.name),
         ...day3Data.map(p => p.name),
-        ...huntingData.map(p => p.name)
+        ...day4Data.map(p => p.name)
     ])].sort();
 
     input.addEventListener('input', (e) => {
@@ -909,8 +907,7 @@ function showTab(tabName) {
         'day2': '2 День 10.12.2026',
         'day3': '3 День 17.12.2026',
         'day4': '4 День 24.12.2026',
-        'results': 'Результаты',
-        'hunting': 'Охота за головами'
+        'results': 'Результаты'
     };
     document.getElementById('currentPhase').textContent = phases[tabName] || 'Межсезонка';
 
@@ -919,7 +916,7 @@ function showTab(tabName) {
     document.getElementById('searchResults').style.display = 'none';
 
     const expandBtn = document.querySelector('.expand-button');
-    if (tabName === 'rating2026' || tabName === 'sandysResults' || tabName === 'day1' || tabName === 'day2' || tabName === 'day3' || tabName === 'results' || tabName === 'rating2027') {
+    if (tabName === 'rating2026' || tabName === 'sandysResults' || tabName === 'day1' || tabName === 'day2' || tabName === 'day3' || tabName === 'day4' || tabName === 'results' || tabName === 'rating2027') {
         expandBtn.style.display = 'block';
     } else {
         expandBtn.style.display = 'none';
@@ -933,8 +930,8 @@ function showTab(tabName) {
     else if (tabName === 'day1') fillDay1Table();
     else if (tabName === 'day2') fillDay2Table();
     else if (tabName === 'day3') fillDay3Table();
+    else if (tabName === 'day4') fillDay4Table();
     else if (tabName === 'results') fillResultsTable();
-    else if (tabName === 'hunting') fillHuntingTable();
     else fillEmptyTab();
 }
 
@@ -954,6 +951,7 @@ function toggleTableExpand() {
     else if (activeTab.id === 'day1') fillDay1Table();
     else if (activeTab.id === 'day2') fillDay2Table();
     else if (activeTab.id === 'day3') fillDay3Table();
+    else if (activeTab.id === 'day4') fillDay4Table();
     else if (activeTab.id === 'results') fillResultsTable();
 }
 
@@ -967,7 +965,7 @@ function resetTableExpand() {
 
 document.addEventListener('DOMContentLoaded', () => {
     setupAutocomplete();
-    showTab('sandysResults');
+    showTab('results');
 
     document.getElementById('clearSearch').addEventListener('click', () => {
         document.getElementById('searchInput').value = '';
@@ -985,6 +983,7 @@ document.addEventListener('DOMContentLoaded', () => {
             else if (activeTab.id === 'day1') fillDay1Table();
             else if (activeTab.id === 'day2') fillDay2Table();
             else if (activeTab.id === 'day3') fillDay3Table();
+            else if (activeTab.id === 'day4') fillDay4Table();
             else if (activeTab.id === 'results') fillResultsTable();
         }
     });

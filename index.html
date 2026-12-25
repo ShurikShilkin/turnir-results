@@ -18,7 +18,7 @@
                 </div>
             </div>
             <div class="tournament-info">
-                <div class="tournament-phase" id="currentPhase">Результаты ФИНАЛА ФИНАЛИСТОВ 2026</div>
+                <div class="tournament-phase" id="currentPhase">Результаты</div>
             </div>
         </header>
 
@@ -27,8 +27,7 @@
             <button class="tab-button" onclick="showTab('day2')">2 день - 10.12.2026</button>
             <button class="tab-button" onclick="showTab('day3')">3 день - 17.12.2026</button>
             <button class="tab-button" onclick="showTab('day4')">4 день - 24.12.2026</button>
-            <button class="tab-button" onclick="showTab('results')">Результаты</button>
-            <button class="tab-button" onclick="showTab('hunting')">Охота за головами</button>
+            <button class="tab-button active" onclick="showTab('results')">Результаты</button>
         </div>
 
         <div class="stats" id="mainStats">
@@ -40,7 +39,7 @@
                 <div class="stat-dates">
                     <div class="date-item">
                         <div class="date-label">Следующая игра</div>
-                        <div class="date-value">24.12.2026</div>
+                        <div class="date-value">02.01.2027</div>
                     </div>
                     <div class="date-item">
                         <div class="date-label">Следующий финал</div>
@@ -68,7 +67,7 @@
         <button class="expand-button" onclick="toggleTableExpand()">Развернуть таблицу</button>
 
         <!-- Архив ФИНАЛ ФИНАЛИСТОВ 2026 -->
-        <div id="sandysResults" class="tab-content active">
+        <div id="sandysResults" class="tab-content">
             <div class="special-tab-content">
                 <h2>🏆 Результаты ФИНАЛА ФИНАЛИСТОВ 2026 🏆</h2>
                 <div class="special-date">Финальное распределение мест</div>
@@ -182,14 +181,27 @@
 
         <!-- 4 день -->
         <div id="day4" class="tab-content">
-            <div class="empty-tab-message">
+            <div class="special-tab-content">
                 <h2>📅 4 день - 24.12.2026</h2>
-                <p>⏳ Данные появятся после игры 24.12.2026</p>
+                <div class="special-date">Результаты игры</div>
+                <table class="tournament-table" id="day4TableElement">
+                    <thead>
+                        <tr>
+                            <th class="col-num">№</th>
+                            <th class="col-name">Имя</th>
+                            <th class="mobile-hide">Вход</th>
+                            <th class="mobile-hide">Добор</th>
+                            <th class="mobile-hide">Выход</th>
+                            <th class="col-total">Выигрыш</th>
+                        </tr>
+                    </thead>
+                    <tbody id="day4Table"></tbody>
+                </table>
             </div>
         </div>
 
         <!-- Результаты -->
-        <div id="results" class="tab-content">
+        <div id="results" class="tab-content active">
             <div class="special-tab-content">
                 <h2>🏆 Результаты 🏆</h2>
                 <div class="special-date">Общая таблица</div>
@@ -207,20 +219,6 @@
                         </tr>
                     </thead>
                     <tbody id="resultsTable"></tbody>
-                </table>
-            </div>
-        </div>
-
-        <!-- Охота за головами -->
-        <div id="hunting" class="tab-content">
-            <div class="special-tab-content">
-                <h2>🏆 Охота за головами 🏆</h2>
-                <div class="special-date">Актуальные номиналы</div>
-                <table class="tournament-table" id="huntingTableElement">
-                    <thead>
-                        <tr><th class="col-num">№</th><th class="col-name">Имя</th><th class="col-value">Цена</th></tr>
-                    </thead>
-                    <tbody id="huntingTable"></tbody>
                 </table>
             </div>
         </div>
